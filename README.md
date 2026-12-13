@@ -108,7 +108,7 @@ thunk 里重放，再跳回入口之后。这些细节在 `core` 与 `injector` 
 ## 四、构建
 
 ```bash
-# 需要 clang（用于 aarch64 交叉编译）与宿主 g++
+# 需要 clang（编译 core.o 与注入器）与 Android NDK（编译 tpm）
 export BASH_ORIG=/path/to/original/bash
 ./build.sh
 ```
@@ -117,7 +117,7 @@ export BASH_ORIG=/path/to/original/bash
 
 - `binject` —— 注入器（在构建机上跑）
 - `core.o` —— 注入核心（aarch64 PIC 目标文件）
-- `tpm` —— 插件管理器
+- `tpm` —— 插件管理器（Android aarch64 可执行文件）
 - `bash.inj` —— 注入后的 bash
 
 可用环境变量：
@@ -127,9 +127,18 @@ export BASH_ORIG=/path/to/original/bash
 | `BASH_ORIG` | 必填 | 原始未注入的 bash |
 | `CC_CORE` | `clang` | 编译 `core.o` 的 aarch64 编译器 |
 | `TARGET` | `aarch64-linux-android` | `--target` 三元组 |
-| `CC_TPM` | `aarch64-linux-gnu-gcc` | 编译 `tpm` 的交叉 gcc |
+| `NDK` | `/opt/android-ndk-r26d` | Android NDK 根目录 |
+| `CCD_TPM` | 自动探测 | NDK 里 `aarch64-linux-androidNN-clang` 全路径 |
 | `CXX_HOST` | `g++` | 编译注入器的宿主 C++ 编译器 |
 | `OUTDIR` | `./build` | 产物目录 |
+
+### 为什么 tpm 必须用 NDK 编译
+
+`tpm` 是跑在 Termux 里的 Android 原生进程。用 GNU 交叉 gcc（哪怕加
+`-static`）编出来的 glibc 产物在 Android 上会被 seccomp 拦截，运行时
+直接报 `Unknown signal 31`（SIGSYS）崩掉。它必须链 `/system/bin/linker64`，
+也就是用 NDK 的 `aarch64-linux-androidNN-clang` 包装器编译。
+本次发布版产生的就是这种 PIE 动态可执行文件。
 
 ### 关于 `TARGET`：它会影响生成的机器码
 
