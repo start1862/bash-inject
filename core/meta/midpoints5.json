@@ -1,0 +1,146 @@
+[
+ {
+  "hid": 5,
+  "site": "0x58890",
+  "lbl": "PROMPT_POST",
+  "kind": "call"
+ },
+ {
+  "hid": 1286,
+  "site": "0x5883c",
+  "lbl": "STREAM_FLUSH",
+  "kind": "call"
+ },
+ {
+  "hid": 1795,
+  "site": "0x95cd0",
+  "lbl": "JOB_SUSPEND",
+  "kind": "call"
+ },
+ {
+  "hid": 2305,
+  "site": "0x9f4f4",
+  "lbl": "RL_LINE_READ",
+  "kind": "call"
+ },
+ {
+  "hid": 2306,
+  "site": "0xa1ce4",
+  "lbl": "RL_COMPLETE",
+  "kind": "call"
+ },
+ {
+  "hid": 4103,
+  "site": "0x6c7fc",
+  "lbl": "EXEC_FAIL_EXIT",
+  "kind": "call"
+ },
+ {
+  "hid": 4612,
+  "site": "0x6ec68",
+  "lbl": "CPU_HWCAP_PROBE",
+  "kind": "call"
+ },
+ {
+  "hid": 4610,
+  "site": "0x6ec90",
+  "lbl": "CPUINFO_OVERRIDE",
+  "kind": "call"
+ },
+ {
+  "hid": 4353,
+  "site": "0x6ce84",
+  "lbl": "GPU_CONTEXT_CREATE",
+  "kind": "call"
+ },
+ {
+  "hid": 4354,
+  "site": "0x6cec0",
+  "lbl": "GPU_SWAP_PRE",
+  "kind": "call"
+ },
+ {
+  "hid": 4355,
+  "site": "0x6ced8",
+  "lbl": "GPU_ENV_INJECT",
+  "kind": "call"
+ },
+ {
+  "hid": 774,
+  "site": "0x7b290",
+  "lbl": "CMD_FORK_POST",
+  "kind": "inline"
+ },
+ {
+  "hid": 1538,
+  "site": "0x69918",
+  "lbl": "PIPE_CLOSE",
+  "kind": "inline"
+ },
+ {
+  "hid": 1540,
+  "site": "0xa84d0",
+  "lbl": "REDIR_CLOSE",
+  "kind": "call"
+ },
+ {
+  "hid": 1283,
+  "site": "0x942b0",
+  "lbl": "STDIN_READ",
+  "kind": "call"
+ },
+ {
+  "hid": 1537,
+  "site": "0x69914",
+  "lbl": "PIPE_CREATE",
+  "kind": "call"
+ },
+ {
+  "hid": 3840,
+  "site": "0x6ac00",
+  "lbl": "USER_BASE",
+  "kind": "call"
+ },
+ {
+  "hid": 4611,
+  "site": "0x95d48",
+  "lbl": "CPU_SIGILL",
+  "kind": "inline"
+ },
+ {
+  "hid": 4356,
+  "site": "0x6cfa4",
+  "lbl": "FRAMEBUFFER_ATTACH",
+  "kind": "call"
+ },
+ {
+  "hid": 1539,
+  "site": "0xa842c",
+  "lbl": "REDIR_OPEN",
+  "kind": "inline"
+ },
+ {
+  "hid": 9,
+  "site": "0x5cac8",
+  "lbl": "PROMPT_TEXT",
+  "kind": "x0"
+ },
+ {
+  "hid": 1287,
+  "site": "0x587c4",
+  "lbl": "CAP_BEGIN",
+  "kind": "call"
+ },
+ {
+  "hid": 1288,
+  "site": "0x587c8",
+  "lbl": "CAP_END",
+  "kind": "call"
+ },
+ {
+  "hid": 770,
+  "site": "0x67530",
+  "lbl": "CMD_POST_EXEC",
+  "kind": "plain"
+ }
+]

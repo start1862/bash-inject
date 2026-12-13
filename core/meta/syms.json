@@ -1,0 +1,4990 @@
+{
+"set_default_locale_vars": {
+"addr": 682552,
+"size": 376
+},
+"terminate_stopped_jobs": {
+"addr": 502924,
+"size": 120
+},
+"progcomp_search": {
+"addr": 704036,
+"size": 52
+},
+"hash_search": {
+"addr": 592992,
+"size": 272
+},
+"expand_string_unsplit": {
+"addr": 537756,
+"size": 96
+},
+"initialize_terminating_signals": {
+"addr": 613344,
+"size": 348
+},
+"bind_function_def": {
+"addr": 466004,
+"size": 152
+},
+"set_dirstack_element": {
+"addr": 750500,
+"size": 124
+},
+"ttgetattr": {
+"addr": 823032,
+"size": 12
+},
+"init_mail_dates": {
+"addr": 594640,
+"size": 20
+},
+"make_subshell_command": {
+"addr": 411784,
+"size": 68
+},
+"caller_builtin": {
+"addr": 708396,
+"size": 520
+},
+"ttnocanon": {
+"addr": 823692,
+"size": 60
+},
+"zungetc": {
+"addr": 821816,
+"size": 44
+},
+"ttrestore": {
+"addr": 823120,
+"size": 64
+},
+"multimeval": {
+"addr": 825852,
+"size": 40
+},
+"shell_version_string": {
+"addr": 621288,
+"size": 84
+},
+"make_bare_simple_command": {
+"addr": 410112,
+"size": 76
+},
+"restore_original_signals": {
+"addr": 603488,
+"size": 12
+},
+"save_bash_argv": {
+"addr": 474052,
+"size": 36
+},
+"setup_exec_ignore": {
+"addr": 685568,
+"size": 12
+},
+"setup_globsort": {
+"addr": 612220,
+"size": 172
+},
+"initialize_readline": {
+"addr": 653472,
+"size": 1760
+},
+"sh_notfound": {
+"addr": 716640,
+"size": 16
+},
+"list_all_jobs": {
+"addr": 504208,
+"size": 32
+},
+"string_list_internal": {
+"addr": 531028,
+"size": 344
+},
+"make_local_array_variable": {
+"addr": 463808,
+"size": 136
+},
+"test_unop": {
+"addr": 616200,
+"size": 68
+},
+"kill_current_pipeline": {
+"addr": 503160,
+"size": 12
+},
+"kill_pid": {
+"addr": 512192,
+"size": 476
+},
+"shift_args": {
+"addr": 712540,
+"size": 196
+},
+"coproc_flush": {
+"addr": 441036,
+"size": 72
+},
+"quote_string_for_globbing": {
+"addr": 609136,
+"size": 1212
+},
+"search_for_command": {
+"addr": 686296,
+"size": 544
+},
+"getcoprocbypid": {
+"addr": 440360,
+"size": 28
+},
+"fatal_error": {
+"addr": 484020,
+"size": 136
+},
+"assoc_quote_escapes": {
+"addr": 639420,
+"size": 100
+},
+"colon_builtin": {
+"addr": 711140,
+"size": 8
+},
+"check_dev_tty": {
+"addr": 403664,
+"size": 80
+},
+"sv_history_control": {
+"addr": 457716,
+"size": 264
+},
+"kill_all_local_variables": {
+"addr": 468536,
+"size": 96
+},
+"procsub_delete": {
+"addr": 497064,
+"size": 236
+},
+"array_from_word_list": {
+"addr": 626832,
+"size": 44
+},
+"can_optimize_connection": {
+"addr": 727376,
+"size": 112
+},
+"legal_identifier": {
+"addr": 846204,
+"size": 4
+},
+"run_pending_traps": {
+"addr": 597028,
+"size": 1164
+},
+"describe_pid": {
+"addr": 503424,
+"size": 140
+},
+"history_builtin": {
+"addr": 741480,
+"size": 2132
+},
+"handle_ignoreeof": {
+"addr": 380688,
+"size": 168
+},
+"ansic_wshouldquote": {
+"addr": 837676,
+"size": 144
+},
+"map_over": {
+"addr": 468724,
+"size": 124
+},
+"bash_delete_histent": {
+"addr": 649684,
+"size": 68
+},
+"xtrace_print_word_list": {
+"addr": 416348,
+"size": 284
+},
+"array_create": {
+"addr": 623672,
+"size": 80
+},
+"fmtulong": {
+"addr": 839024,
+"size": 592
+},
+"set_signal_hard_ignored": {
+"addr": 604104,
+"size": 40
+},
+"export_builtin": {
+"addr": 764228,
+"size": 12
+},
+"push_source": {
+"addr": 474460,
+"size": 120
+},
+"setup_async_signals": {
+"addr": 444240,
+"size": 88
+},
+"expand_assignment_string_to_string": {
+"addr": 537852,
+"size": 12
+},
+"restart_job_control": {
+"addr": 515352,
+"size": 40
+},
+"builtin_bind_var_to_int": {
+"addr": 715620,
+"size": 8
+},
+"skip_to_delim": {
+"addr": 526656,
+"size": 1224
+},
+"split_at_delims": {
+"addr": 529888,
+"size": 1140
+},
+"get_shopt_options": {
+"addr": 781220,
+"size": 112
+},
+"builtin_bind_variable": {
+"addr": 715428,
+"size": 192
+},
+"dequote_list": {
+"addr": 538820,
+"size": 120
+},
+"sh_readonly": {
+"addr": 716736,
+"size": 16
+},
+"expand_subscript_string": {
+"addr": 558900,
+"size": 192
+},
+"array_quote": {
+"addr": 624848,
+"size": 88
+},
+"array_remove": {
+"addr": 626408,
+"size": 228
+},
+"zreset": {
+"addr": 822156,
+"size": 20
+},
+"sys_error": {
+"addr": 484372,
+"size": 208
+},
+"xparse_dolparen": {
+"addr": 374680,
+"size": 724
+},
+"reset_mail_files": {
+"addr": 594464,
+"size": 52
+},
+"assign_array_var_from_word_list": {
+"addr": 632472,
+"size": 180
+},
+"get_minus_o_opts": {
+"addr": 760544,
+"size": 64
+},
+"make_local_variable": {
+"addr": 462884,
+"size": 768
+},
+"set_return_trap": {
+"addr": 600392,
+"size": 12
+},
+"wcdequote_pathname": {
+"addr": 800312,
+"size": 92
+},
+"inttostr": {
+"addr": 821484,
+"size": 20
+},
+"array_quote_escapes": {
+"addr": 624936,
+"size": 88
+},
+"progcomp_dispose": {
+"addr": 703744,
+"size": 44
+},
+"get_exitstat": {
+"addr": 712988,
+"size": 364
+},
+"making_children": {
+"addr": 493040,
+"size": 28
+},
+"alias_expand_word": {
+"addr": 622388,
+"size": 64
+},
+"exportable_function_name": {
+"addr": 402752,
+"size": 64
+},
+"bind_array_variable": {
+"addr": 630412,
+"size": 224
+},
+"parse_shellopts": {
+"addr": 761640,
+"size": 124
+},
+"utf8_mbschr": {
+"addr": 846220,
+"size": 4
+},
+"noquote_glob_filename": {
+"addr": 611600,
+"size": 112
+},
+"put_command_name_into_env": {
+"addr": 472404,
+"size": 20
+},
+"strip_trailing_ifs_whitespace": {
+"addr": 535852,
+"size": 216
+},
+"array_to_word_list": {
+"addr": 625528,
+"size": 120
+},
+"find_in_path": {
+"addr": 688264,
+"size": 8
+},
+"u32tochar": {
+"addr": 843836,
+"size": 68
+},
+"group_member": {
+"addr": 406788,
+"size": 128
+},
+"set_bash_input_fd": {
+"addr": 605008,
+"size": 64
+},
+"falarm": {
+"addr": 848292,
+"size": 120
+},
+"print_comsub": {
+"addr": 414908,
+"size": 56
+},
+"sh_closepipe": {
+"addr": 404452,
+"size": 64
+},
+"procsub_unsetflag": {
+"addr": 501664,
+"size": 144
+},
+"test_command": {
+"addr": 617788,
+"size": 328
+},
+"shopt_builtin": {
+"addr": 779408,
+"size": 712
+},
+"maybe_append_history": {
+"addr": 650024,
+"size": 268
+},
+"bind_keyseq_to_unix_command": {
+"addr": 674360,
+"size": 328
+},
+"notify_and_cleanup": {
+"addr": 508344,
+"size": 108
+},
+"trap_handler": {
+"addr": 598456,
+"size": 476
+},
+"check_signals": {
+"addr": 599192,
+"size": 68
+},
+"get_name_for_error": {
+"addr": 482904,
+"size": 164
+},
+"strlist_sort": {
+"addr": 831292,
+"size": 32
+},
+"legal_alias_name": {
+"addr": 846208,
+"size": 4
+},
+"append_process": {
+"addr": 502660,
+"size": 104
+},
+"get_random_number": {
+"addr": 459664,
+"size": 96
+},
+"freeze_jobs_list": {
+"addr": 514864,
+"size": 24
+},
+"tcgetwinsize": {
+"addr": 840816,
+"size": 12
+},
+"fsleep": {
+"addr": 848412,
+"size": 184
+},
+"uwp_init": {
+"addr": 607272,
+"size": 48
+},
+"maybe_execute_file": {
+"addr": 724904,
+"size": 60
+},
+"list_reverse": {
+"addr": 680436,
+"size": 36
+},
+"string_to_rlimtype": {
+"addr": 401592,
+"size": 152
+},
+"print_word_list": {
+"addr": 414964,
+"size": 12
+},
+"coproc_unsetvars": {
+"addr": 440860,
+"size": 100
+},
+"discard_last_procsub_child": {
+"addr": 493348,
+"size": 96
+},
+"builtin_unbind_variable": {
+"addr": 715776,
+"size": 112
+},
+"show_local_var_attributes": {
+"addr": 766752,
+"size": 220
+},
+"copy_function_def_contents": {
+"addr": 481720,
+"size": 124
+},
+"sh_validfd": {
+"addr": 403548,
+"size": 36
+},
+"make_word": {
+"addr": 408476,
+"size": 36
+},
+"make_command": {
+"addr": 408672,
+"size": 52
+},
+"wcsmatch": {
+"addr": 806356,
+"size": 20
+},
+"pop_scope": {
+"addr": 472936,
+"size": 136
+},
+"localetrans": {
+"addr": 684456,
+"size": 172
+},
+"strvec_sort": {
+"addr": 832172,
+"size": 72
+},
+"spname": {
+"addr": 832652,
+"size": 660
+},
+"chkexport": {
+"addr": 471912,
+"size": 68
+},
+"connect_async_list": {
+"addr": 412092,
+"size": 152
+},
+"make_array_variable_value": {
+"addr": 630160,
+"size": 252
+},
+"bzero": {
+"addr": 821320,
+"size": 20
+},
+"dequote_escapes": {
+"addr": 549768,
+"size": 376
+},
+"all_local_variables": {
+"addr": 469604,
+"size": 196
+},
+"expand_word": {
+"addr": 549184,
+"size": 48
+},
+"parse_and_execute_cleanup": {
+"addr": 728004,
+"size": 88
+},
+"close_buffered_stream": {
+"addr": 606524,
+"size": 56
+},
+"utf8_mbstrlen": {
+"addr": 846604,
+"size": 80
+},
+"do_redirections": {
+"addr": 689196,
+"size": 224
+},
+"array_variable_part": {
+"addr": 637288,
+"size": 48
+},
+"disown_builtin": {
+"addr": 744436,
+"size": 496
+},
+"quote_escapes": {
+"addr": 549336,
+"size": 8
+},
+"strlist_to_word_list": {
+"addr": 831520,
+"size": 24
+},
+"run_debug_trap": {
+"addr": 601636,
+"size": 364
+},
+"reset_shell_flags": {
+"addr": 492880,
+"size": 68
+},
+"xmbsrtowcs": {
+"addr": 817536,
+"size": 380
+},
+"udequote_pathname": {
+"addr": 800224,
+"size": 88
+},
+"run_exit_trap": {
+"addr": 601152,
+"size": 456
+},
+"ungetc_with_restart": {
+"addr": 604944,
+"size": 64
+},
+"ttfd_onechar": {
+"addr": 823304,
+"size": 48
+},
+"bash_initialize_history": {
+"addr": 648708,
+"size": 88
+},
+"utf8_mblen": {
+"addr": 846312,
+"size": 292
+},
+"clear_fifo_list": {
+"addr": 551080,
+"size": 80
+},
+"set_compatibility_opts": {
+"addr": 781084,
+"size": 100
+},
+"init_bash_argv": {
+"addr": 474000,
+"size": 52
+},
+"sv_execignore": {
+"addr": 474928,
+"size": 4
+},
+"strcreplace": {
+"addr": 681404,
+"size": 560
+},
+"signal_is_async_ignored": {
+"addr": 604208,
+"size": 20
+},
+"set_trap_state": {
+"addr": 598416,
+"size": 40
+},
+"strvec_create": {
+"addr": 831572,
+"size": 16
+},
+"wait_for": {
+"addr": 497364,
+"size": 1776
+},
+"anonopen": {
+"addr": 846168,
+"size": 28
+},
+"parse_and_execute": {
+"addr": 728092,
+"size": 1652
+},
+"setup_history_ignore": {
+"addr": 652640,
+"size": 12
+},
+"sv_tz": {
+"addr": 475420,
+"size": 60
+},
+"strvec_remove": {
+"addr": 831740,
+"size": 120
+},
+"save_posix_options": {
+"addr": 401552,
+"size": 40
+},
+"array_modcase": {
+"addr": 625824,
+"size": 172
+},
+"procsub_clear": {
+"addr": 499200,
+"size": 132
+},
+"declare_builtin": {
+"addr": 717036,
+"size": 8
+},
+"signal_is_special": {
+"addr": 604044,
+"size": 20
+},
+"all_visible_variables": {
+"addr": 469496,
+"size": 12
+},
+"remove_alias": {
+"addr": 621956,
+"size": 104
+},
+"dispose_var_context": {
+"addr": 472424,
+"size": 52
+},
+"get_dollar_var_value": {
+"addr": 537392,
+"size": 140
+},
+"unbind_function_def": {
+"addr": 468356,
+"size": 80
+},
+"stop_making_children": {
+"addr": 493176,
+"size": 12
+},
+"complete_builtin": {
+"addr": 795064,
+"size": 732
+},
+"reallocarray": {
+"addr": 848780,
+"size": 56
+},
+"builtin_address_internal": {
+"addr": 715024,
+"size": 204
+},
+"local_builtin": {
+"addr": 721560,
+"size": 116
+},
+"dispose_process": {
+"addr": 502628,
+"size": 32
+},
+"initialize_aliases": {
+"addr": 621488,
+"size": 48
+},
+"assoc_remove_quoted_nulls": {
+"addr": 639720,
+"size": 112
+},
+"mk_msgstr": {
+"addr": 684680,
+"size": 240
+},
+"first_pending_trap": {
+"addr": 599076,
+"size": 8
+},
+"enable_builtin": {
+"addr": 722516,
+"size": 1288
+},
+"shopt_listopt": {
+"addr": 781404,
+"size": 140
+},
+"find_path_file": {
+"addr": 686212,
+"size": 8
+},
+"yyerror": {
+"addr": 369280,
+"size": 44
+},
+"find_reserved_word": {
+"addr": 375928,
+"size": 80
+},
+"undo_partial_redirects": {
+"addr": 437260,
+"size": 44
+},
+"assign_array_var_from_string": {
+"addr": 632340,
+"size": 132
+},
+"sv_histtimefmt": {
+"addr": 457984,
+"size": 68
+},
+"makunbound": {
+"addr": 467556,
+"size": 324
+},
+"false_builtin": {
+"addr": 711148,
+"size": 8
+},
+"show_shell_version": {
+"addr": 621372,
+"size": 116
+},
+"coproc_fdchk": {
+"addr": 441912,
+"size": 60
+},
+"fg_builtin": {
+"addr": 736492,
+"size": 192
+},
+"show_var_attributes": {
+"addr": 766028,
+"size": 460
+},
+"unset_readahead_token": {
+"addr": 374668,
+"size": 12
+},
+"bash_default_histfile": {
+"addr": 649980,
+"size": 44
+},
+"terminate_current_pipeline": {
+"addr": 502764,
+"size": 160
+},
+"all_array_variables": {
+"addr": 469884,
+"size": 12
+},
+"clear_dollar_vars": {
+"addr": 473256,
+"size": 100
+},
+"builtin_warning": {
+"addr": 716440,
+"size": 168
+},
+"phash_create": {
+"addr": 591708,
+"size": 48
+},
+"initialize_shell_variables": {
+"addr": 452744,
+"size": 3200
+},
+"make_funcname_visible": {
+"addr": 459760,
+"size": 64
+},
+"compat_init": {
+"addr": 846212,
+"size": 8
+},
+"parser_error": {
+"addr": 484580,
+"size": 428
+},
+"posix_unbind_tempvar": {
+"addr": 467380,
+"size": 104
+},
+"save_proc_status": {
+"addr": 495972,
+"size": 96
+},
+"sh_contains_quotes": {
+"addr": 835736,
+"size": 76
+},
+"valid_identifier": {
+"addr": 402164,
+"size": 60
+},
+"find_variable_notempenv": {
+"addr": 461264,
+"size": 68
+},
+"phash_remove": {
+"addr": 591824,
+"size": 124
+},
+"set_or_show_attributes": {
+"addr": 764240,
+"size": 1280
+},
+"init_yy_io": {
+"addr": 369384,
+"size": 112
+},
+"assignment": {
+"addr": 403004,
+"size": 236
+},
+"print_rlimtype": {
+"addr": 401744,
+"size": 148
+},
+"make_word_flags": {
+"addr": 408136,
+"size": 340
+},
+"fc_builtin": {
+"addr": 733628,
+"size": 2272
+},
+"extract_function_subst": {
+"addr": 520316,
+"size": 72
+},
+"sh_ttyerror": {
+"addr": 716964,
+"size": 72
+},
+"sh_modcase": {
+"addr": 841840,
+"size": 1316
+},
+"unset_builtin": {
+"addr": 762692,
+"size": 1344
+},
+"source_file": {
+"addr": 726868,
+"size": 112
+},
+"find_special_builtin": {
+"addr": 715300,
+"size": 52
+},
+"sv_shcompat": {
+"addr": 458300,
+"size": 208
+},
+"anonclose": {
+"addr": 846196,
+"size": 4
+},
+"ignore_signal": {
+"addr": 600952,
+"size": 200
+},
+"ttattr": {
+"addr": 823184,
+"size": 48
+},
+"remember_args": {
+"addr": 712244,
+"size": 216
+},
+"array_insert": {
+"addr": 625996,
+"size": 412
+},
+"make_redirection": {
+"addr": 411128,
+"size": 336
+},
+"sv_globignore": {
+"addr": 474800,
+"size": 24
+},
+"strvec_to_word_list": {
+"addr": 832432,
+"size": 196
+},
+"filter_stringlist": {
+"addr": 695560,
+"size": 408
+},
+"compopt_builtin": {
+"addr": 797868,
+"size": 728
+},
+"uw_dispose_words": {
+"addr": 422652,
+"size": 4
+},
+"clear_pending_traps": {
+"addr": 599152,
+"size": 40
+},
+"get_variable_value": {
+"addr": 461716,
+"size": 48
+},
+"discard_pipeline": {
+"addr": 493284,
+"size": 64
+},
+"wait_for_background_pids": {
+"addr": 506676,
+"size": 444
+},
+"wait_for_any_job": {
+"addr": 508876,
+"size": 988
+},
+"read_tty_modified": {
+"addr": 758840,
+"size": 12
+},
+"signal_name": {
+"addr": 596532,
+"size": 44
+},
+"sv_globsort": {
+"addr": 474932,
+"size": 4
+},
+"save_pipeline": {
+"addr": 493444,
+"size": 128
+},
+"ansicstr": {
+"addr": 835856,
+"size": 1248
+},
+"describe_command": {
+"addr": 771620,
+"size": 1164
+},
+"reset_rl_instream": {
+"addr": 751028,
+"size": 52
+},
+"assoc_to_kvpair_list": {
+"addr": 642164,
+"size": 172
+},
+"ignore_glob_matches": {
+"addr": 610872,
+"size": 332
+},
+"sh_getopt_dispose_istate": {
+"addr": 793992,
+"size": 4
+},
+"extglob_pattern_p": {
+"addr": 818816,
+"size": 64
+},
+"run_trap_cleanup": {
+"addr": 601608,
+"size": 28
+},
+"coproc_active": {
+"addr": 442196,
+"size": 44
+},
+"sv_optind": {
+"addr": 475480,
+"size": 72
+},
+"reset_terminating_signals": {
+"addr": 613940,
+"size": 172
+},
+"find_global_variable_last_nameref": {
+"addr": 460644,
+"size": 124
+},
+"open_redir_file": {
+"addr": 730876,
+"size": 280
+},
+"restore_token_state": {
+"addr": 370740,
+"size": 56
+},
+"set_signal": {
+"addr": 599336,
+"size": 384
+},
+"exit_shell": {
+"addr": 359708,
+"size": 196
+},
+"command_builtin": {
+"addr": 711156,
+"size": 480
+},
+"get_original_signal": {
+"addr": 600556,
+"size": 112
+},
+"print_assoc_assignment": {
+"addr": 636900,
+"size": 108
+},
+"merge_function_temporary_env": {
+"addr": 471468,
+"size": 28
+},
+"word_list_remove_quoted_nulls": {
+"addr": 532232,
+"size": 52
+},
+"initialize_job_control": {
+"addr": 513032,
+"size": 860
+},
+"sv_funcnest": {
+"addr": 458508,
+"size": 100
+},
+"nameref_transform_name": {
+"addr": 461056,
+"size": 140
+},
+"pop_var_context": {
+"addr": 472600,
+"size": 148
+},
+"list_append": {
+"addr": 680500,
+"size": 36
+},
+"check_signals_and_traps": {
+"addr": 599260,
+"size": 20
+},
+"show_localname_attributes": {
+"addr": 767408,
+"size": 140
+},
+"parser_in_command_position": {
+"addr": 376056,
+"size": 116
+},
+"reap_dead_jobs": {
+"addr": 511000,
+"size": 24
+},
+"execute_shell_function": {
+"addr": 442492,
+"size": 120
+},
+"array_value": {
+"addr": 637336,
+"size": 8
+},
+"clean_itemlist": {
+"addr": 695456,
+"size": 104
+},
+"set_original_signal": {
+"addr": 600804,
+"size": 88
+},
+"xtrace_print_assignment": {
+"addr": 416100,
+"size": 248
+},
+"trap_builtin": {
+"addr": 769580,
+"size": 956
+},
+"set_dollar_vars_changed": {
+"addr": 712460,
+"size": 80
+},
+"sh_getopt_alloc_istate": {
+"addr": 793984,
+"size": 8
+},
+"tt_setnoecho": {
+"addr": 823412,
+"size": 28
+},
+"executing_line_number": {
+"addr": 422900,
+"size": 136
+},
+"convert_var_to_assoc": {
+"addr": 629888,
+"size": 148
+},
+"reset_internal_getopt": {
+"addr": 794992,
+"size": 32
+},
+"ttsetattr": {
+"addr": 823044,
+"size": 12
+},
+"job_control_active_p": {
+"addr": 515284,
+"size": 68
+},
+"sh_neednumarg": {
+"addr": 716624,
+"size": 16
+},
+"main": {
+"addr": 352912,
+"size": 5884
+},
+"set_signal_handler": {
+"addr": 615584,
+"size": 168
+},
+"make_case_command": {
+"addr": 409524,
+"size": 96
+},
+"valid_alias_name": {
+"addr": 402816,
+"size": 80
+},
+"sv_histchars": {
+"addr": 475296,
+"size": 124
+},
+"set_maxchild": {
+"addr": 513960,
+"size": 132
+},
+"expand_string": {
+"addr": 537672,
+"size": 72
+},
+"should_ignore_glob_matches": {
+"addr": 610860,
+"size": 12
+},
+"substring": {
+"addr": 680912,
+"size": 76
+},
+"err_unboundvar": {
+"addr": 485084,
+"size": 16
+},
+"wait_sigint_cleanup": {
+"addr": 507820,
+"size": 20
+},
+"buffered_ungetchar": {
+"addr": 607088,
+"size": 84
+},
+"print_assignment": {
+"addr": 459204,
+"size": 148
+},
+"init_eltstate": {
+"addr": 630964,
+"size": 28
+},
+"extract_command_subst": {
+"addr": 518836,
+"size": 92
+},
+"mbsmbchar": {
+"addr": 844920,
+"size": 240
+},
+"bind_array_element": {
+"addr": 630760,
+"size": 16
+},
+"bash_history_reinit": {
+"addr": 649192,
+"size": 112
+},
+"err_invalidid": {
+"addr": 485116,
+"size": 16
+},
+"array_flush": {
+"addr": 623852,
+"size": 88
+},
+"clear_shell_input_line": {
+"addr": 371404,
+"size": 28
+},
+"timeval_to_secs": {
+"addr": 826200,
+"size": 132
+},
+"ttfd_noecho": {
+"addr": 823440,
+"size": 20
+},
+"parser_expanding_alias": {
+"addr": 370888,
+"size": 32
+},
+"quote_compound_array_list": {
+"addr": 635864,
+"size": 560
+},
+"fd_to_buffered_stream": {
+"addr": 605628,
+"size": 252
+},
+"redirection_expand": {
+"addr": 688980,
+"size": 216
+},
+"sh_mktmpfd": {
+"addr": 829092,
+"size": 284
+},
+"save_parser_state": {
+"addr": 373728,
+"size": 328
+},
+"array_patsub": {
+"addr": 625648,
+"size": 176
+},
+"time_to_check_mail": {
+"addr": 594188,
+"size": 172
+},
+"stream_on_stack": {
+"addr": 369608,
+"size": 36
+},
+"sh_makepath": {
+"addr": 826484,
+"size": 432
+},
+"clear_unwind_protect_list": {
+"addr": 608196,
+"size": 56
+},
+"hash_dispose": {
+"addr": 594012,
+"size": 40
+},
+"save_lastarg": {
+"addr": 442244,
+"size": 68
+},
+"sv_opterr": {
+"addr": 474824,
+"size": 64
+},
+"xtrace_print_cond_term": {
+"addr": 417992,
+"size": 312
+},
+"alloc_process": {
+"addr": 502560,
+"size": 68
+},
+"putenv": {
+"addr": 820892,
+"size": 132
+},
+"sh_openpipe": {
+"addr": 404364,
+"size": 88
+},
+"validate_inherited_value": {
+"addr": 461768,
+"size": 44
+},
+"make_local_assoc_variable": {
+"addr": 464056,
+"size": 136
+},
+"strlist_resize": {
+"addr": 829760,
+"size": 112
+},
+"copy_redirect": {
+"addr": 481456,
+"size": 172
+},
+"maybe_add_history": {
+"addr": 651132,
+"size": 208
+},
+"xtrace_set": {
+"addr": 415240,
+"size": 164
+},
+"assoc_to_word_list": {
+"addr": 640076,
+"size": 8
+},
+"executable_or_directory": {
+"addr": 686080,
+"size": 32
+},
+"strsub": {
+"addr": 680988,
+"size": 416
+},
+"tt_setcbreak": {
+"addr": 823752,
+"size": 52
+},
+"find_variable": {
+"addr": 457404,
+"size": 92
+},
+"hangup_all_jobs": {
+"addr": 503044,
+"size": 116
+},
+"array_unshift_element": {
+"addr": 624824,
+"size": 12
+},
+"decode_signal": {
+"addr": 596576,
+"size": 400
+},
+"utf8_mbsmbchar": {
+"addr": 846228,
+"size": 32
+},
+"skipsubscript": {
+"addr": 525496,
+"size": 664
+},
+"expand_word_leave_quoted": {
+"addr": 549260,
+"size": 76
+},
+"uw_rl_set_signals": {
+"addr": 672604,
+"size": 4
+},
+"initialize_bashopts": {
+"addr": 782312,
+"size": 104
+},
+"rewind_input_string": {
+"addr": 369232,
+"size": 48
+},
+"should_suppress_fork": {
+"addr": 727228,
+"size": 148
+},
+"sh_mktmpfp": {
+"addr": 829376,
+"size": 84
+},
+"check_identifier": {
+"addr": 402504,
+"size": 92
+},
+"array_shift": {
+"addr": 624380,
+"size": 256
+},
+"find_user_command": {
+"addr": 686112,
+"size": 8
+},
+"delete_procsubs": {
+"addr": 551680,
+"size": 104
+},
+"skip_to_histexp": {
+"addr": 527880,
+"size": 820
+},
+"coproc_fdclose": {
+"addr": 441972,
+"size": 52
+},
+"set_if_not": {
+"addr": 457180,
+"size": 96
+},
+"show_name_attributes": {
+"addr": 767340,
+"size": 68
+},
+"read_command": {
+"addr": 362620,
+"size": 284
+},
+"make_word_from_token": {
+"addr": 408512,
+"size": 80
+},
+"coproc_wclose": {
+"addr": 441392,
+"size": 52
+},
+"adjust_shell_level": {
+"addr": 458656,
+"size": 344
+},
+"sv_comp_wordbreaks": {
+"addr": 474768,
+"size": 32
+},
+"shopt_setopt": {
+"addr": 781332,
+"size": 72
+},
+"sh_exit": {
+"addr": 360680,
+"size": 12
+},
+"print_arith_command": {
+"addr": 417604,
+"size": 60
+},
+"strvec_flush": {
+"addr": 831644,
+"size": 52
+},
+"get_job_by_pid": {
+"addr": 503172,
+"size": 120
+},
+"extract_process_subst": {
+"addr": 523940,
+"size": 36
+},
+"ttfd_cbreak": {
+"addr": 823804,
+"size": 48
+},
+"strlist_merge": {
+"addr": 830208,
+"size": 236
+},
+"delete_all_variables": {
+"addr": 468632,
+"size": 12
+},
+"restore_funcarray_state": {
+"addr": 442392,
+"size": 96
+},
+"char_is_quoted": {
+"addr": 528700,
+"size": 600
+},
+"array_to_assign": {
+"addr": 628420,
+"size": 712
+},
+"tokenize_array_reference": {
+"addr": 637008,
+"size": 272
+},
+"expand_words_no_vars": {
+"addr": 562656,
+"size": 8
+},
+"set_procsub_status": {
+"addr": 551640,
+"size": 40
+},
+"set_minus_o_option": {
+"addr": 761036,
+"size": 188
+},
+"uw_dispose_fd_bitmap": {
+"addr": 422808,
+"size": 4
+},
+"print_var_value": {
+"addr": 459496,
+"size": 168
+},
+"progcomp_flush": {
+"addr": 703712,
+"size": 28
+},
+"sh_wrerror": {
+"addr": 716920,
+"size": 44
+},
+"print_var_list": {
+"addr": 459144,
+"size": 60
+},
+"nchars_avail": {
+"addr": 843384,
+"size": 356
+},
+"print_select_command_head": {
+"addr": 417356,
+"size": 76
+},
+"xtrace_fdchk": {
+"addr": 415524,
+"size": 24
+},
+"wmatchlen": {
+"addr": 819952,
+"size": 448
+},
+"list_minus_o_opts": {
+"addr": 760264,
+"size": 200
+},
+"sh_mkdoublequoted": {
+"addr": 833952,
+"size": 372
+},
+"fd_ispipe": {
+"addr": 403584,
+"size": 80
+},
+"show_all_var_attributes": {
+"addr": 766488,
+"size": 264
+},
+"xtrace_print_case_command_head": {
+"addr": 417544,
+"size": 60
+},
+"buffered_getchar": {
+"addr": 606720,
+"size": 368
+},
+"quote_nosplit": {
+"addr": 549760,
+"size": 8
+},
+"pushd_builtin": {
+"addr": 747564,
+"size": 800
+},
+"bind_assoc_variable": {
+"addr": 630776,
+"size": 80
+},
+"procsub_reap": {
+"addr": 499512,
+"size": 84
+},
+"assign_compound_array_list": {
+"addr": 633672,
+"size": 1364
+},
+"pcomp_set_readline_variables": {
+"addr": 699396,
+"size": 120
+},
+"nohup_all_jobs": {
+"addr": 514576,
+"size": 156
+},
+"umatchlen": {
+"addr": 819160,
+"size": 440
+},
+"array_to_kvpair_list": {
+"addr": 627100,
+"size": 164
+},
+"bash_groupname_completion_function": {
+"addr": 672464,
+"size": 64
+},
+"end_job_control": {
+"addr": 515180,
+"size": 104
+},
+"fd_is_bash_input": {
+"addr": 605072,
+"size": 76
+},
+"parse_bashopts": {
+"addr": 782140,
+"size": 172
+},
+"clear_hostname_list": {
+"addr": 664896,
+"size": 84
+},
+"sh_quote_reusable": {
+"addr": 835432,
+"size": 140
+},
+"sh_mbsnlen": {
+"addr": 845160,
+"size": 256
+},
+"trim_pathname": {
+"addr": 405584,
+"size": 388
+},
+"coproc_reap": {
+"addr": 441160,
+"size": 180
+},
+"phash_insert": {
+"addr": 591948,
+"size": 228
+},
+"delete_all_jobs": {
+"addr": 514352,
+"size": 224
+},
+"timeval_to_cpu": {
+"addr": 825932,
+"size": 268
+},
+"process_exit_status": {
+"addr": 496264,
+"size": 40
+},
+"alias_expand": {
+"addr": 622452,
+"size": 1056
+},
+"sh_notbuiltin": {
+"addr": 716904,
+"size": 16
+},
+"report_error": {
+"addr": 483520,
+"size": 104
+},
+"tilde_initialize": {
+"addr": 406240,
+"size": 208
+},
+"exit_builtin": {
+"addr": 732808,
+"size": 156
+},
+"default_columns": {
+"addr": 407640,
+"size": 168
+},
+"make_new_array_variable": {
+"addr": 463752,
+"size": 56
+},
+"array_keys_to_word_list": {
+"addr": 626952,
+"size": 148
+},
+"make_until_command": {
+"addr": 409856,
+"size": 16
+},
+"push_dollar_vars": {
+"addr": 473424,
+"size": 216
+},
+"compspec_copy": {
+"addr": 703292,
+"size": 344
+},
+"type_builtin": {
+"addr": 771012,
+"size": 556
+},
+"find_shell_builtin": {
+"addr": 715228,
+"size": 36
+},
+"close_new_fifos": {
+"addr": 551428,
+"size": 136
+},
+"all_exported_variables": {
+"addr": 469508,
+"size": 12
+},
+"glob_pattern_p": {
+"addr": 799752,
+"size": 316
+},
+"reset_readahead_token": {
+"addr": 374644,
+"size": 24
+},
+"array_to_string": {
+"addr": 629132,
+"size": 368
+},
+"cd_builtin": {
+"addr": 708916,
+"size": 844
+},
+"popd_builtin": {
+"addr": 749520,
+"size": 556
+},
+"display_signal_list": {
+"addr": 714368,
+"size": 656
+},
+"line_isblank": {
+"addr": 403360,
+"size": 40
+},
+"unbind_array_element": {
+"addr": 636424,
+"size": 368
+},
+"zgetline": {
+"addr": 841068,
+"size": 328
+},
+"extract_colon_unit": {
+"addr": 406060,
+"size": 180
+},
+"check_unbind_variable": {
+"addr": 468144,
+"size": 104
+},
+"get_urandom32": {
+"addr": 847048,
+"size": 216
+},
+"parser_remaining_input": {
+"addr": 373504,
+"size": 60
+},
+"get_all_original_signals": {
+"addr": 600668,
+"size": 136
+},
+"sh_single_quote": {
+"addr": 833408,
+"size": 156
+},
+"shell_is_restricted": {
+"addr": 359904,
+"size": 48
+},
+"read_secondary_line": {
+"addr": 371432,
+"size": 936
+},
+"file_iswdir": {
+"addr": 404644,
+"size": 56
+},
+"ttnoecho": {
+"addr": 823460,
+"size": 60
+},
+"pretty_print_loop": {
+"addr": 362904,
+"size": 232
+},
+"print_for_command_head": {
+"addr": 416632,
+"size": 56
+},
+"xtrace_print_for_command_head": {
+"addr": 417296,
+"size": 60
+},
+"sh_mktmpname": {
+"addr": 828768,
+"size": 136
+},
+"strvec_mresize": {
+"addr": 831612,
+"size": 8
+},
+"err_readonly": {
+"addr": 485100,
+"size": 16
+},
+"shell_glob_filename": {
+"addr": 610672,
+"size": 188
+},
+"bind_variable": {
+"addr": 456284,
+"size": 552
+},
+"ansiexpand": {
+"addr": 837944,
+"size": 188
+},
+"update_export_env_inplace": {
+"addr": 472244,
+"size": 160
+},
+"subshell_exit": {
+"addr": 360692,
+"size": 60
+},
+"maybe_save_shell_history": {
+"addr": 650292,
+"size": 228
+},
+"set_pipestatus_from_exit": {
+"addr": 476132,
+"size": 28
+},
+"dispose_used_env_vars": {
+"addr": 470212,
+"size": 44
+},
+"setifs": {
+"addr": 559524,
+"size": 340
+},
+"zreadcintr": {
+"addr": 822524,
+"size": 140
+},
+"get_group_array": {
+"addr": 407404,
+"size": 180
+},
+"optimize_subshell_command": {
+"addr": 727652,
+"size": 132
+},
+"which_set_flags": {
+"addr": 492592,
+"size": 172
+},
+"make_arith_command": {
+"addr": 409872,
+"size": 88
+},
+"mbschr": {
+"addr": 848836,
+"size": 292
+},
+"make_absolute": {
+"addr": 404864,
+"size": 80
+},
+"map_over_funcs": {
+"addr": 469172,
+"size": 92
+},
+"expand_string_assignment": {
+"addr": 537864,
+"size": 160
+},
+"strlist_walk": {
+"addr": 831212,
+"size": 80
+},
+"print_case_command_head": {
+"addr": 417492,
+"size": 52
+},
+"reset_shell_options": {
+"addr": 761872,
+"size": 92
+},
+"cmd_init": {
+"addr": 407900,
+"size": 80
+},
+"array_to_kvpair": {
+"addr": 627724,
+"size": 696
+},
+"bash_re_edit": {
+"addr": 664588,
+"size": 104
+},
+"restore_pipestatus_array": {
+"addr": 476060,
+"size": 72
+},
+"make_arith_for_command": {
+"addr": 408932,
+"size": 484
+},
+"sigpipe_handler": {
+"addr": 615292,
+"size": 36
+},
+"fd_berror": {
+"addr": 606648,
+"size": 72
+},
+"xtrace_reset": {
+"addr": 415424,
+"size": 100
+},
+"hash_bucket": {
+"addr": 592948,
+"size": 44
+},
+"command_word_completion_function": {
+"addr": 667624,
+"size": 2596
+},
+"zread": {
+"addr": 821860,
+"size": 212
+},
+"bg_builtin": {
+"addr": 737092,
+"size": 164
+},
+"remove_unwind_protect": {
+"addr": 608048,
+"size": 20
+},
+"new_fd_bitmap": {
+"addr": 422680,
+"size": 88
+},
+"bash_dequote_text": {
+"addr": 675128,
+"size": 24
+},
+"sv_ifs": {
+"addr": 473228,
+"size": 28
+},
+"fnx_tofs": {
+"addr": 843752,
+"size": 4
+},
+"make_cond_command": {
+"addr": 410044,
+"size": 68
+},
+"sv_ignoreeof": {
+"addr": 457580,
+"size": 136
+},
+"break_builtin": {
+"addr": 707632,
+"size": 180
+},
+"ttcbreak": {
+"addr": 823852,
+"size": 60
+},
+"coproc_dispose": {
+"addr": 440712,
+"size": 148
+},
+"sv_xtracefd": {
+"addr": 458052,
+"size": 248
+},
+"bash_default_completion": {
+"addr": 664980,
+"size": 812
+},
+"bash_directory_completion_matches": {
+"addr": 674980,
+"size": 148
+},
+"sh_physpath": {
+"addr": 827652,
+"size": 872
+},
+"shtimer_alloc": {
+"addr": 847264,
+"size": 80
+},
+"sh_invalidid": {
+"addr": 716688,
+"size": 16
+},
+"mbstrlen": {
+"addr": 844736,
+"size": 184
+},
+"dirs_builtin": {
+"addr": 748604,
+"size": 916
+},
+"find_alias": {
+"addr": 621536,
+"size": 52
+},
+"valid_function_name": {
+"addr": 402896,
+"size": 108
+},
+"sh_canonpath": {
+"addr": 826916,
+"size": 588
+},
+"sh_nojobs": {
+"addr": 716824,
+"size": 32
+},
+"job_exit_status": {
+"addr": 507920,
+"size": 20
+},
+"parse_string": {
+"addr": 730276,
+"size": 600
+},
+"bash_brace_completion": {
+"addr": 647600,
+"size": 180
+},
+"with_input_from_stream": {
+"addr": 370224,
+"size": 36
+},
+"print_array_assignment": {
+"addr": 636792,
+"size": 108
+},
+"save_pipestatus_array": {
+"addr": 476008,
+"size": 52
+},
+"getcoprocbyname": {
+"addr": 440428,
+"size": 84
+},
+"ttfd_nocanon": {
+"addr": 823676,
+"size": 16
+},
+"discard_unwind_frame": {
+"addr": 607432,
+"size": 280
+},
+"polite_directory_format": {
+"addr": 405432,
+"size": 152
+},
+"initialize_itemlist": {
+"addr": 695416,
+"size": 40
+},
+"sh_erange": {
+"addr": 716752,
+"size": 56
+},
+"xtrace_init": {
+"addr": 415404,
+"size": 20
+},
+"reset_parser": {
+"addr": 374420,
+"size": 224
+},
+"string_rest_of_args": {
+"addr": 537532,
+"size": 60
+},
+"initialize_traps": {
+"addr": 596180,
+"size": 352
+},
+"make_select_command": {
+"addr": 408904,
+"size": 28
+},
+"same_file": {
+"addr": 403744,
+"size": 180
+},
+"maybe_make_export_env": {
+"addr": 470532,
+"size": 468
+},
+"expand_arith_string": {
+"addr": 538024,
+"size": 452
+},
+"assoc_remove": {
+"addr": 639212,
+"size": 72
+},
+"history_delimiting_chars": {
+"addr": 376328,
+"size": 748
+},
+"dollar_vars_changed": {
+"addr": 712752,
+"size": 12
+},
+"sh_getopt_restore_state": {
+"addr": 793928,
+"size": 56
+},
+"ignore_tty_job_signals": {
+"addr": 505324,
+"size": 40
+},
+"expand_compound_array_assignment": {
+"addr": 632652,
+"size": 840
+},
+"pop_args": {
+"addr": 474248,
+"size": 208
+},
+"init_notfound_str": {
+"addr": 444328,
+"size": 32
+},
+"sh_invalidsig": {
+"addr": 716704,
+"size": 16
+},
+"u32toutf8": {
+"addr": 843944,
+"size": 328
+},
+"utf8_mbscmp": {
+"addr": 846224,
+"size": 4
+},
+"xtrace_print_select_command_head": {
+"addr": 417432,
+"size": 60
+},
+"sh_set_lines_and_columns": {
+"addr": 459032,
+"size": 112
+},
+"set_current_flags": {
+"addr": 492832,
+"size": 48
+},
+"procsub_add": {
+"addr": 496816,
+"size": 140
+},
+"getifs": {
+"addr": 559864,
+"size": 60
+},
+"printable_filename": {
+"addr": 405972,
+"size": 88
+},
+"uw_close": {
+"addr": 422896,
+"size": 4
+},
+"extract_array_assignment_list": {
+"addr": 523976,
+"size": 88
+},
+"set_tty_state": {
+"addr": 505908,
+"size": 136
+},
+"valid_function_word": {
+"addr": 403240,
+"size": 120
+},
+"string_list_pos_params": {
+"addr": 531984,
+"size": 248
+},
+"sh_un_double_quote": {
+"addr": 834324,
+"size": 120
+},
+"uw_set_error_trap": {
+"addr": 600376,
+"size": 4
+},
+"all_visible_functions": {
+"addr": 469468,
+"size": 12
+},
+"test_builtin": {
+"addr": 769180,
+"size": 180
+},
+"unlink_all_fifos": {
+"addr": 551424,
+"size": 4
+},
+"sh_setnodelay": {
+"addr": 403476,
+"size": 60
+},
+"getopts_reset": {
+"addr": 778352,
+"size": 28
+},
+"flush_eltstate": {
+"addr": 630992,
+"size": 16
+},
+"make_group_command": {
+"addr": 409480,
+"size": 44
+},
+"bind_var_to_int": {
+"addr": 465612,
+"size": 112
+},
+"getmaxchild": {
+"addr": 821416,
+"size": 52
+},
+"open_buffered_stream": {
+"addr": 606484,
+"size": 40
+},
+"internal_strmatch": {
+"addr": 806376,
+"size": 100
+},
+"valid_nameref_value": {
+"addr": 402224,
+"size": 92
+},
+"command_errstr": {
+"addr": 483100,
+"size": 24
+},
+"array_subrange": {
+"addr": 625292,
+"size": 236
+},
+"pwd_builtin": {
+"addr": 710488,
+"size": 400
+},
+"printf_builtin": {
+"addr": 783080,
+"size": 6088
+},
+"internal_getopt": {
+"addr": 794128,
+"size": 864
+},
+"u32cconv": {
+"addr": 844360,
+"size": 376
+},
+"unsetenv": {
+"addr": 821156,
+"size": 84
+},
+"uw_lastpipe_cleanup": {
+"addr": 442240,
+"size": 4
+},
+"without_job_control": {
+"addr": 515104,
+"size": 76
+},
+"expand_words_shellexp": {
+"addr": 562664,
+"size": 8
+},
+"set_sigwinch_handler": {
+"addr": 615544,
+"size": 40
+},
+"find_shell_variable": {
+"addr": 461428,
+"size": 96
+},
+"string_list": {
+"addr": 531372,
+"size": 12
+},
+"assoc_dispose": {
+"addr": 638916,
+"size": 48
+},
+"wait_for_job": {
+"addr": 508452,
+"size": 424
+},
+"divtimeval": {
+"addr": 825892,
+"size": 40
+},
+"internal_warning": {
+"addr": 484212,
+"size": 80
+},
+"set_sigchld_handler": {
+"addr": 515392,
+"size": 16
+},
+"find_tempenv_variable": {
+"addr": 470188,
+"size": 24
+},
+"fmtumax": {
+"addr": 839616,
+"size": 592
+},
+"reset_shopt_options": {
+"addr": 780460,
+"size": 624
+},
+"locale_decpoint": {
+"addr": 685340,
+"size": 56
+},
+"brace_expand": {
+"addr": 642864,
+"size": 2976
+},
+"bash_servicename_completion_function": {
+"addr": 672216,
+"size": 248
+},
+"glob_patscan_wc": {
+"addr": 813948,
+"size": 376
+},
+"initialize_signals": {
+"addr": 613164,
+"size": 180
+},
+"get_string_value": {
+"addr": 459000,
+"size": 32
+},
+"fifos_pending": {
+"addr": 551256,
+"size": 4
+},
+"tt_seteightbit": {
+"addr": 823520,
+"size": 40
+},
+"get_buffered_stream": {
+"addr": 606604,
+"size": 44
+},
+"find_variable_nameref": {
+"addr": 459936,
+"size": 228
+},
+"force_execute_file": {
+"addr": 726800,
+"size": 60
+},
+"path_dot_or_dotdot": {
+"addr": 404700,
+"size": 76
+},
+"strlist_flush": {
+"addr": 829872,
+"size": 48
+},
+"strlist_from_word_list": {
+"addr": 831324,
+"size": 196
+},
+"remove_quoted_escapes": {
+"addr": 551024,
+"size": 56
+},
+"initialize_signames": {
+"addr": 704372,
+"size": 764
+},
+"builtin_arrayref_flags": {
+"addr": 715888,
+"size": 20
+},
+"dispose_words": {
+"addr": 422308,
+"size": 120
+},
+"xfree": {
+"addr": 704368,
+"size": 4
+},
+"delete_all_contexts": {
+"addr": 472756,
+"size": 56
+},
+"set_buffered_stream": {
+"addr": 606580,
+"size": 24
+},
+"enable_hostname_completion": {
+"addr": 653132,
+"size": 340
+},
+"extract_dollar_brace_string": {
+"addr": 520388,
+"size": 3520
+},
+"ansic_quote": {
+"addr": 837104,
+"size": 572
+},
+"get_dirstack_from_string": {
+"addr": 750276,
+"size": 224
+},
+"array_dispose_element": {
+"addr": 623940,
+"size": 48
+},
+"trap_to_sighandler": {
+"addr": 600508,
+"size": 48
+},
+"bashline_reset": {
+"addr": 664444,
+"size": 144
+},
+"strlist_append": {
+"addr": 830444,
+"size": 212
+},
+"sh_badpid": {
+"addr": 716720,
+"size": 16
+},
+"print_timeval": {
+"addr": 826332,
+"size": 152
+},
+"copy_command": {
+"addr": 481844,
+"size": 716
+},
+"array_to_argv": {
+"addr": 627264,
+"size": 160
+},
+"expand_and_quote_assoc_word": {
+"addr": 635296,
+"size": 568
+},
+"get_numeric_arg": {
+"addr": 712776,
+"size": 212
+},
+"push_token": {
+"addr": 374392,
+"size": 28
+},
+"get_group_list": {
+"addr": 407216,
+"size": 188
+},
+"sh_get_home_dir": {
+"addr": 458608,
+"size": 48
+},
+"xrealloc": {
+"addr": 704220,
+"size": 80
+},
+"make_command_string": {
+"addr": 412364,
+"size": 52
+},
+"sh_getopt": {
+"addr": 793412,
+"size": 516
+},
+"legal_number": {
+"addr": 846200,
+"size": 4
+},
+"async_redirect_stdin": {
+"addr": 437432,
+"size": 128
+},
+"kvpair_assignment_p": {
+"addr": 633492,
+"size": 44
+},
+"find_variable_for_assignment": {
+"addr": 461612,
+"size": 92
+},
+"any_signals_trapped": {
+"addr": 599084,
+"size": 68
+},
+"assoc_dequote": {
+"addr": 639520,
+"size": 100
+},
+"shtimer_unset": {
+"addr": 847644,
+"size": 100
+},
+"shell_ungets": {
+"addr": 372616,
+"size": 388
+},
+"coproc_init": {
+"addr": 440512,
+"size": 24
+},
+"sh_badjob": {
+"addr": 716808,
+"size": 16
+},
+"shtimer_clear": {
+"addr": 847748,
+"size": 36
+},
+"make_here_document": {
+"addr": 410360,
+"size": 680
+},
+"array_shift_element": {
+"addr": 624836,
+"size": 12
+},
+"find_variable_no_invisible": {
+"addr": 461524,
+"size": 88
+},
+"assign_in_env": {
+"addr": 466156,
+"size": 628
+},
+"array_keys": {
+"addr": 638280,
+"size": 260
+},
+"copy_fifo_list": {
+"addr": 551160,
+"size": 96
+},
+"programmable_completions": {
+"addr": 699576,
+"size": 844
+},
+"assoc_reference": {
+"addr": 639284,
+"size": 36
+},
+"path_value": {
+"addr": 686220,
+"size": 76
+},
+"sh_invalidnum": {
+"addr": 711928,
+"size": 84
+},
+"urandom_close": {
+"addr": 847000,
+"size": 48
+},
+"signal_in_progress": {
+"addr": 604228,
+"size": 20
+},
+"make_variable_value": {
+"addr": 464192,
+"size": 716
+},
+"unbind_nameref": {
+"addr": 467880,
+"size": 60
+},
+"logout_builtin": {
+"addr": 733444,
+"size": 112
+},
+"set_default_lang": {
+"addr": 684388,
+"size": 68
+},
+"make_pattern_list": {
+"addr": 409620,
+"size": 88
+},
+"procsub_search": {
+"addr": 496956,
+"size": 108
+},
+"sh_double_quote": {
+"addr": 833564,
+"size": 388
+},
+"shtimer_dispose": {
+"addr": 847416,
+"size": 4
+},
+"unbind_variable": {
+"addr": 467484,
+"size": 72
+},
+"set_posix_options": {
+"addr": 401432,
+"size": 44
+},
+"sh_eaccess": {
+"addr": 824692,
+"size": 368
+},
+"get_directory_stack": {
+"addr": 750624,
+"size": 224
+},
+"mailstat": {
+"addr": 838132,
+"size": 848
+},
+"dispose_redirects": {
+"addr": 422052,
+"size": 156
+},
+"set_pwd": {
+"addr": 456836,
+"size": 344
+},
+"remember_mail_dates": {
+"addr": 594660,
+"size": 308
+},
+"uw_maybe_set_sigchld_trap": {
+"addr": 599280,
+"size": 56
+},
+"expand_string_unsplit_to_string": {
+"addr": 537744,
+"size": 12
+},
+"push_stream": {
+"addr": 370292,
+"size": 156
+},
+"ulimit_builtin": {
+"addr": 772800,
+"size": 1448
+},
+"eval_builtin": {
+"addr": 724836,
+"size": 68
+},
+"do_assignment": {
+"addr": 536068,
+"size": 56
+},
+"uitos": {
+"addr": 821688,
+"size": 104
+},
+"coproc_alloc": {
+"addr": 440536,
+"size": 176
+},
+"mapfile_builtin": {
+"addr": 746352,
+"size": 1176
+},
+"sh_mktmpdir": {
+"addr": 829460,
+"size": 136
+},
+"sh_backslash_quote_for_double_quotes": {
+"addr": 835008,
+"size": 424
+},
+"find_variable_tempenv": {
+"addr": 461196,
+"size": 68
+},
+"setup_glob_ignore": {
+"addr": 611712,
+"size": 84
+},
+"array_expand_index": {
+"addr": 635036,
+"size": 260
+},
+"bash_clear_history": {
+"addr": 649656,
+"size": 28
+},
+"num_posix_options": {
+"addr": 401476,
+"size": 8
+},
+"assoc_keys_to_word_list": {
+"addr": 642156,
+"size": 8
+},
+"make_function_def": {
+"addr": 411464,
+"size": 320
+},
+"sub_append_string": {
+"addr": 518636,
+"size": 200
+},
+"bash_tilde_find_word": {
+"addr": 406620,
+"size": 168
+},
+"coproc_fdsave": {
+"addr": 442024,
+"size": 12
+},
+"zmapfd": {
+"addr": 840496,
+"size": 320
+},
+"glob_dirscan": {
+"addr": 820400,
+"size": 196
+},
+"check_binary_file": {
+"addr": 404196,
+"size": 168
+},
+"difftimeval": {
+"addr": 825728,
+"size": 64
+},
+"push_scope": {
+"addr": 472920,
+"size": 16
+},
+"uw_reset_rl_instream": {
+"addr": 751080,
+"size": 4
+},
+"command_substitute": {
+"addr": 554648,
+"size": 1636
+},
+"strvec_search": {
+"addr": 831912,
+"size": 80
+},
+"dispose_word": {
+"addr": 422208,
+"size": 100
+},
+"stop_pipeline": {
+"addr": 493716,
+"size": 1672
+},
+"ttfd_eightbit": {
+"addr": 823560,
+"size": 32
+},
+"gather_here_documents": {
+"addr": 369052,
+"size": 180
+},
+"make_coproc_command": {
+"addr": 411852,
+"size": 88
+},
+"find_variable_last_nameref": {
+"addr": 460416,
+"size": 184
+},
+"unbind_global_variable_noref": {
+"addr": 468084,
+"size": 60
+},
+"err_badarraysub": {
+"addr": 485056,
+"size": 28
+},
+"procsub_waitall": {
+"addr": 499140,
+"size": 60
+},
+"is_directory": {
+"addr": 686056,
+"size": 24
+},
+"strlist_prefix_suffix": {
+"addr": 830656,
+"size": 448
+},
+"pcomp_set_compspec_options": {
+"addr": 699516,
+"size": 60
+},
+"progcomp_create": {
+"addr": 703636,
+"size": 48
+},
+"unwind_protect_mem": {
+"addr": 608396,
+"size": 120
+},
+"coproc_setvars": {
+"addr": 441512,
+"size": 400
+},
+"addtimeval": {
+"addr": 825792,
+"size": 60
+},
+"list_running_jobs": {
+"addr": 504176,
+"size": 32
+},
+"hash_create": {
+"addr": 592504,
+"size": 96
+},
+"get_hostname_list": {
+"addr": 664764,
+"size": 40
+},
+"isnetconn": {
+"addr": 825132,
+"size": 140
+},
+"sigint_sighandler": {
+"addr": 615328,
+"size": 200
+},
+"bind_global_variable": {
+"addr": 464908,
+"size": 72
+},
+"start_pipeline": {
+"addr": 493068,
+"size": 108
+},
+"progcomp_remove": {
+"addr": 703788,
+"size": 92
+},
+"assoc_quote": {
+"addr": 639320,
+"size": 100
+},
+"set_exit_status": {
+"addr": 360752,
+"size": 16
+},
+"uw_maybe_set_error_trap": {
+"addr": 600380,
+"size": 12
+},
+"sv_histignore": {
+"addr": 457980,
+"size": 4
+},
+"hash_remove": {
+"addr": 593496,
+"size": 180
+},
+"set_locale_var": {
+"addr": 683128,
+"size": 804
+},
+"expand_string_to_string": {
+"addr": 537592,
+"size": 12
+},
+"set_default_locale": {
+"addr": 682384,
+"size": 104
+},
+"test_binop": {
+"addr": 615940,
+"size": 260
+},
+"times_builtin": {
+"addr": 769360,
+"size": 220
+},
+"builtin_help": {
+"addr": 740812,
+"size": 124
+},
+"umask_builtin": {
+"addr": 774840,
+"size": 388
+},
+"assoc_insert": {
+"addr": 638972,
+"size": 124
+},
+"job_exit_signal": {
+"addr": 508028,
+"size": 36
+},
+"find_index_in_alist": {
+"addr": 680792,
+"size": 120
+},
+"shtimer_set": {
+"addr": 847420,
+"size": 224
+},
+"executable_file": {
+"addr": 685992,
+"size": 64
+},
+"zreadc": {
+"addr": 822384,
+"size": 140
+},
+"unclosed_pair": {
+"addr": 529300,
+"size": 504
+},
+"do_assignment_no_expand": {
+"addr": 537184,
+"size": 56
+},
+"unbind_unix_command": {
+"addr": 674896,
+"size": 84
+},
+"save_token_state": {
+"addr": 370668,
+"size": 72
+},
+"dispose_function_def_contents": {
+"addr": 422544,
+"size": 48
+},
+"find_flag": {
+"addr": 492176,
+"size": 56
+},
+"hash_size": {
+"addr": 592600,
+"size": 12
+},
+"echo_builtin": {
+"addr": 721856,
+"size": 660
+},
+"expand_words": {
+"addr": 559976,
+"size": 8
+},
+"merge_temporary_env": {
+"addr": 471000,
+"size": 56
+},
+"maybe_call_trap_handler": {
+"addr": 603876,
+"size": 128
+},
+"strvec_posixcmp": {
+"addr": 832100,
+"size": 36
+},
+"reinit_special_variables": {
+"addr": 474728,
+"size": 40
+},
+"exec_builtin": {
+"addr": 731732,
+"size": 984
+},
+"phash_search": {
+"addr": 592176,
+"size": 312
+},
+"make_new_assoc_variable": {
+"addr": 464000,
+"size": 56
+},
+"dirspell": {
+"addr": 833312,
+"size": 96
+},
+"file_isdir": {
+"addr": 404572,
+"size": 72
+},
+"ansic_shouldquote": {
+"addr": 837820,
+"size": 124
+},
+"hash_flush": {
+"addr": 593856,
+"size": 156
+},
+"signal_is_trapped": {
+"addr": 604004,
+"size": 20
+},
+"get_current_prompt_level": {
+"addr": 377076,
+"size": 36
+},
+"getdtablesize": {
+"addr": 821280,
+"size": 24
+},
+"uw_restore_funcarray_state": {
+"addr": 442488,
+"size": 4
+},
+"run_unwind_protects": {
+"addr": 608172,
+"size": 24
+},
+"return_builtin": {
+"addr": 759264,
+"size": 204
+},
+"get_current_flags": {
+"addr": 492764,
+"size": 68
+},
+"tteightbit": {
+"addr": 823592,
+"size": 60
+},
+"restore_parser_state": {
+"addr": 374056,
+"size": 336
+},
+"jobs_builtin": {
+"addr": 743632,
+"size": 804
+},
+"function_substitute": {
+"addr": 551784,
+"size": 1976
+},
+"set_var_attribute": {
+"addr": 765532,
+"size": 496
+},
+"get_working_directory": {
+"addr": 713420,
+"size": 224
+},
+"posix_readline_initialize": {
+"addr": 652884,
+"size": 164
+},
+"sv_locale": {
+"addr": 475552,
+"size": 112
+},
+"zreadn": {
+"addr": 822664,
+"size": 180
+},
+"set_shellopts": {
+"addr": 761224,
+"size": 416
+},
+"uw_restore_parser_state": {
+"addr": 390280,
+"size": 4
+},
+"find_function": {
+"addr": 456192,
+"size": 12
+},
+"file_status": {
+"addr": 685580,
+"size": 288
+},
+"set_impossible_sigchld_trap": {
+"addr": 599720,
+"size": 56
+},
+"find_variable_noref": {
+"addr": 460600,
+"size": 44
+},
+"no_options": {
+"addr": 711836,
+"size": 92
+},
+"strlist_copy": {
+"addr": 830048,
+"size": 160
+},
+"extract_arithmetic_subst": {
+"addr": 523908,
+"size": 32
+},
+"bashline_set_event_hook": {
+"addr": 664092,
+"size": 24
+},
+"setup_ignore_patterns": {
+"addr": 611796,
+"size": 424
+},
+"utf8_mbsnlen": {
+"addr": 846260,
+"size": 52
+},
+"parser_restore_alias": {
+"addr": 371196,
+"size": 20
+},
+"all_shell_variables": {
+"addr": 469356,
+"size": 8
+},
+"var_attribute_string": {
+"addr": 766972,
+"size": 368
+},
+"bashline_set_filename_hooks": {
+"addr": 661952,
+"size": 88
+},
+"find_or_make_array_variable": {
+"addr": 631924,
+"size": 332
+},
+"no_args": {
+"addr": 711744,
+"size": 92
+},
+"programming_error": {
+"addr": 483624,
+"size": 232
+},
+"expand_word_unsplit": {
+"addr": 549232,
+"size": 28
+},
+"netopen": {
+"addr": 825272,
+"size": 448
+},
+"ttsave": {
+"addr": 823056,
+"size": 64
+},
+"list_length": {
+"addr": 680472,
+"size": 28
+},
+"list_stopped_jobs": {
+"addr": 503936,
+"size": 32
+},
+"check_read_timeout": {
+"addr": 750896,
+"size": 60
+},
+"restore_traps": {
+"addr": 603500,
+"size": 308
+},
+"sh_noassign": {
+"addr": 712012,
+"size": 16
+},
+"read_octal": {
+"addr": 713352,
+"size": 68
+},
+"strvec_copy": {
+"addr": 831992,
+"size": 108
+},
+"shtimer_cleanup": {
+"addr": 847744,
+"size": 4
+},
+"unfreeze_jobs_list": {
+"addr": 514888,
+"size": 16
+},
+"shtimer_chktimeout": {
+"addr": 847784,
+"size": 164
+},
+"sv_strict_posix": {
+"addr": 457496,
+"size": 84
+},
+"set_working_directory": {
+"addr": 713644,
+"size": 68
+},
+"initialize_flags": {
+"addr": 492948,
+"size": 68
+},
+"count_all_jobs": {
+"addr": 514732,
+"size": 132
+},
+"sh_restricted": {
+"addr": 716872,
+"size": 32
+},
+"assoc_patsub": {
+"addr": 640084,
+"size": 176
+},
+"sigwinch_sighandler": {
+"addr": 615528,
+"size": 16
+},
+"bashline_reinitialize": {
+"addr": 664080,
+"size": 12
+},
+"unquoted_glob_pattern_p": {
+"addr": 608560,
+"size": 468
+},
+"get_alias_value": {
+"addr": 621588,
+"size": 48
+},
+"strlist_create": {
+"addr": 829672,
+"size": 88
+},
+"initialize_shell_builtins": {
+"addr": 715352,
+"size": 40
+},
+"array_dequote_escapes": {
+"addr": 625112,
+"size": 88
+},
+"get_locale_var": {
+"addr": 684188,
+"size": 84
+},
+"parse_symbolic_mode": {
+"addr": 775528,
+"size": 712
+},
+"xstrmatch": {
+"addr": 814420,
+"size": 444
+},
+"check_bash_input": {
+"addr": 605968,
+"size": 84
+},
+"_getenv": {
+"addr": 820888,
+"size": 4
+},
+"strlist_remove": {
+"addr": 829972,
+"size": 76
+},
+"strip_trailing": {
+"addr": 681964,
+"size": 72
+},
+"convert_var_to_array": {
+"addr": 629760,
+"size": 128
+},
+"sh_regmatch": {
+"addr": 824024,
+"size": 460
+},
+"tt_setonechar": {
+"addr": 823232,
+"size": 72
+},
+"named_function_string": {
+"addr": 419552,
+"size": 492
+},
+"unwind_protect_tag_on_stack": {
+"addr": 608272,
+"size": 72
+},
+"restore_sigmask": {
+"addr": 614696,
+"size": 20
+},
+"seedrand": {
+"addr": 846812,
+"size": 40
+},
+"sbrand": {
+"addr": 846788,
+"size": 24
+},
+"make_while_command": {
+"addr": 409776,
+"size": 16
+},
+"uw_dispose_command": {
+"addr": 422540,
+"size": 4
+},
+"invalidate_cached_quoted_dollar_at": {
+"addr": 559092,
+"size": 40
+},
+"delete_proc_status": {
+"addr": 496552,
+"size": 116
+},
+"initialize_job_signals": {
+"addr": 514092,
+"size": 144
+},
+"run_interrupt_trap": {
+"addr": 598280,
+"size": 68
+},
+"kill_builtin": {
+"addr": 745004,
+"size": 1028
+},
+"valid_array_reference": {
+"addr": 637280,
+"size": 8
+},
+"uw_maybe_set_return_trap": {
+"addr": 600404,
+"size": 12
+},
+"copy_word": {
+"addr": 481312,
+"size": 44
+},
+"default_tty_job_signals": {
+"addr": 505364,
+"size": 140
+},
+"sv_path": {
+"addr": 474888,
+"size": 4
+},
+"copy_redirects": {
+"addr": 481628,
+"size": 92
+},
+"sh_invalidoptname": {
+"addr": 716672,
+"size": 16
+},
+"execute_command": {
+"addr": 423036,
+"size": 196
+},
+"string_list_dollar_star": {
+"addr": 531520,
+"size": 120
+},
+"xwcsrtombs": {
+"addr": 818404,
+"size": 412
+},
+"termsig_handler": {
+"addr": 614944,
+"size": 348
+},
+"make_for_command": {
+"addr": 408788,
+"size": 28
+},
+"quote_string": {
+"addr": 550144,
+"size": 336
+},
+"array_walk": {
+"addr": 624292,
+"size": 88
+},
+"compspec_dispose": {
+"addr": 703176,
+"size": 116
+},
+"conf_standard_path": {
+"addr": 407584,
+"size": 56
+},
+"restore_pgrp_pipe": {
+"addr": 515464,
+"size": 16
+},
+"remove_quoted_nulls": {
+"addr": 534492,
+"size": 396
+},
+"bash_history_enable": {
+"addr": 649328,
+"size": 104
+},
+"valid_number": {
+"addr": 401924,
+"size": 240
+},
+"assign_array_element": {
+"addr": 631008,
+"size": 632
+},
+"read_builtin": {
+"addr": 751084,
+"size": 7432
+},
+"cleanup_the_pipeline": {
+"addr": 493188,
+"size": 96
+},
+"sh_backslash_quote": {
+"addr": 834444,
+"size": 564
+},
+"unset_sigwinch_handler": {
+"addr": 615752,
+"size": 16
+},
+"sh_setlinebuf": {
+"addr": 821468,
+"size": 16
+},
+"array_dispose": {
+"addr": 623988,
+"size": 52
+},
+"get_posix_options": {
+"addr": 401484,
+"size": 68
+},
+"find_global_variable_noref": {
+"addr": 460368,
+"size": 48
+},
+"load_history": {
+"addr": 649432,
+"size": 224
+},
+"alias_builtin": {
+"addr": 705144,
+"size": 468
+},
+"get_current_options": {
+"addr": 760608,
+"size": 156
+},
+"glob_patscan": {
+"addr": 810208,
+"size": 372
+},
+"list_string": {
+"addr": 532284,
+"size": 1236
+},
+"duplicate_buffered_stream": {
+"addr": 606052,
+"size": 348
+},
+"builtin_find_indexed_array": {
+"addr": 715628,
+"size": 148
+},
+"zreadintr": {
+"addr": 822296,
+"size": 88
+},
+"bcopy": {
+"addr": 821304,
+"size": 16
+},
+"ttonechar": {
+"addr": 823352,
+"size": 60
+},
+"dispose_partial_redirects": {
+"addr": 437388,
+"size": 44
+},
+"save_pgrp_pipe": {
+"addr": 515420,
+"size": 44
+},
+"dispose_word_desc": {
+"addr": 422592,
+"size": 60
+},
+"zsyncfd": {
+"addr": 822844,
+"size": 76
+},
+"reader_loop": {
+"addr": 361668,
+"size": 952
+},
+"unset_bash_input": {
+"addr": 360796,
+"size": 84
+},
+"string_list_dollar_at": {
+"addr": 531640,
+"size": 236
+},
+"str_firstdiff": {
+"addr": 682036,
+"size": 80
+},
+"wcsnwidth": {
+"addr": 848596,
+"size": 184
+},
+"set_var_read_only": {
+"addr": 468648,
+"size": 76
+},
+"dequote_string": {
+"addr": 550480,
+"size": 456
+},
+"stupidly_hack_special_variables": {
+"addr": 467184,
+"size": 120
+},
+"execute_array_command": {
+"addr": 363136,
+"size": 152
+},
+"bind_function": {
+"addr": 465724,
+"size": 204
+},
+"pat_subst": {
+"addr": 556284,
+"size": 1276
+},
+"make_builtin_argv": {
+"addr": 712196,
+"size": 48
+},
+"setenv": {
+"addr": 821024,
+"size": 132
+},
+"clear_string_list_expander": {
+"addr": 371360,
+"size": 44
+},
+"close_fd_bitmap": {
+"addr": 422812,
+"size": 84
+},
+"uw_maybe_set_debug_trap": {
+"addr": 600324,
+"size": 12
+},
+"u32tocesc": {
+"addr": 843904,
+"size": 40
+},
+"pop_stream": {
+"addr": 370448,
+"size": 220
+},
+"find_token_in_alist": {
+"addr": 680704,
+"size": 88
+},
+"run_unwind_frame": {
+"addr": 607712,
+"size": 20
+},
+"assoc_replace": {
+"addr": 639096,
+"size": 116
+},
+"set_current_options": {
+"addr": 760764,
+"size": 272
+},
+"array_dequote": {
+"addr": 625024,
+"size": 88
+},
+"evalstring": {
+"addr": 731156,
+"size": 296
+},
+"yyparse": {
+"addr": 363752,
+"size": 5072
+},
+"with_input_from_string": {
+"addr": 370112,
+"size": 36
+},
+"progcomp_insert": {
+"addr": 703880,
+"size": 156
+},
+"bind_lastarg": {
+"addr": 442312,
+"size": 64
+},
+"find_global_variable": {
+"addr": 461332,
+"size": 96
+},
+"clean_simple_command": {
+"addr": 411940,
+"size": 152
+},
+"dispose_function_def": {
+"addr": 422504,
+"size": 36
+},
+"hash_insert": {
+"addr": 593676,
+"size": 180
+},
+"sv_childmax": {
+"addr": 476160,
+"size": 44
+},
+"procsub_setflag": {
+"addr": 501524,
+"size": 140
+},
+"close_buffered_fd": {
+"addr": 605880,
+"size": 88
+},
+"var_lookup": {
+"addr": 459824,
+"size": 60
+},
+"assoc_subrange": {
+"addr": 639832,
+"size": 244
+},
+"sh_invalidopt": {
+"addr": 716656,
+"size": 16
+},
+"get_tty_state": {
+"addr": 505820,
+"size": 88
+},
+"internal_error": {
+"addr": 484156,
+"size": 56
+},
+"sh_invalidjob": {
+"addr": 716856,
+"size": 16
+},
+"stdin_redirects": {
+"addr": 693132,
+"size": 112
+},
+"set_expand_once": {
+"addr": 715908,
+"size": 96
+},
+"queue_sigchld_trap": {
+"addr": 600264,
+"size": 48
+},
+"strvec_mcreate": {
+"addr": 831588,
+"size": 16
+},
+"compspec_create": {
+"addr": 703124,
+"size": 52
+},
+"bash_tilde_expand": {
+"addr": 405152,
+"size": 280
+},
+"set_current_prompt_level": {
+"addr": 377112,
+"size": 52
+},
+"last_history_line": {
+"addr": 652652,
+"size": 28
+},
+"de_backslash": {
+"addr": 526264,
+"size": 392
+},
+"free_mail_files": {
+"addr": 594516,
+"size": 124
+},
+"hash_walk": {
+"addr": 594052,
+"size": 108
+},
+"sh_getopt_restore_istate": {
+"addr": 794064,
+"size": 44
+},
+"strvec_resize": {
+"addr": 831604,
+"size": 8
+},
+"dispose_variable": {
+"addr": 467304,
+"size": 76
+},
+"wait_builtin": {
+"addr": 776300,
+"size": 1804
+},
+"array_assign_list": {
+"addr": 626876,
+"size": 76
+},
+"reset_local_contexts": {
+"addr": 472868,
+"size": 52
+},
+"add_unwind_protect": {
+"addr": 607332,
+"size": 100
+},
+"sh_getopt_save_istate": {
+"addr": 793996,
+"size": 68
+},
+"print_func_list": {
+"addr": 459352,
+"size": 88
+},
+"user_command_matches": {
+"addr": 687268,
+"size": 472
+},
+"make_simple_command": {
+"addr": 410188,
+"size": 172
+},
+"dispose_exec_redirects": {
+"addr": 437344,
+"size": 44
+},
+"source_builtin": {
+"addr": 767980,
+"size": 812
+},
+"restore_pipeline": {
+"addr": 493572,
+"size": 144
+},
+"sh_get_env_value": {
+"addr": 461764,
+"size": 4
+},
+"delete_var": {
+"addr": 468436,
+"size": 100
+},
+"yy_input_name": {
+"addr": 369496,
+"size": 28
+},
+"optimize_shell_function": {
+"addr": 727784,
+"size": 128
+},
+"compgen_builtin": {
+"addr": 796924,
+"size": 944
+},
+"posix_initialize": {
+"addr": 401188,
+"size": 244
+},
+"push_var_context": {
+"addr": 472476,
+"size": 100
+},
+"jobs_list_frozen_status": {
+"addr": 514916,
+"size": 12
+},
+"quote_globbing_chars": {
+"addr": 610348,
+"size": 324
+},
+"sh_charvis": {
+"addr": 845428,
+"size": 480
+},
+"bash_history_disable": {
+"addr": 649304,
+"size": 24
+},
+"uw_maybe_restore_getopt_state": {
+"addr": 442376,
+"size": 16
+},
+"uw_pop_args": {
+"addr": 474456,
+"size": 4
+},
+"do_word_assignment": {
+"addr": 537176,
+"size": 8
+},
+"array_variable_name": {
+"addr": 631688,
+"size": 236
+},
+"free_buffered_stream": {
+"addr": 605564,
+"size": 64
+},
+"file_error": {
+"addr": 483464,
+"size": 56
+},
+"file_exists": {
+"addr": 404516,
+"size": 56
+},
+"bind_variable_value": {
+"addr": 464980,
+"size": 300
+},
+"sh_stat": {
+"addr": 824484,
+"size": 208
+},
+"disable_priv_mode": {
+"addr": 359296,
+"size": 168
+},
+"coproc_close": {
+"addr": 440960,
+"size": 76
+},
+"cond_test": {
+"addr": 616268,
+"size": 120
+},
+"array_from_argv": {
+"addr": 627424,
+"size": 300
+},
+"suspend_builtin": {
+"addr": 768904,
+"size": 260
+},
+"mitos": {
+"addr": 821596,
+"size": 72
+},
+"decode_prompt_string": {
+"addr": 377164,
+"size": 2436
+},
+"execute_variable_command": {
+"addr": 373564,
+"size": 164
+},
+"assoc_flush": {
+"addr": 638964,
+"size": 8
+},
+"uinttostr": {
+"addr": 821668,
+"size": 20
+},
+"bash_delete_last_history": {
+"addr": 649852,
+"size": 128
+},
+"getenv": {
+"addr": 820596,
+"size": 292
+},
+"get_current_user_info": {
+"addr": 360880,
+"size": 328
+},
+"print_cond_command": {
+"addr": 417664,
+"size": 56
+},
+"get_job_by_name": {
+"addr": 713712,
+"size": 316
+},
+"remove_backslashes": {
+"addr": 539424,
+"size": 88
+},
+"xdupmbstowcs": {
+"addr": 817916,
+"size": 488
+},
+"unbind_global_variable": {
+"addr": 467988,
+"size": 96
+},
+"set_directory_hook": {
+"addr": 671476,
+"size": 36
+},
+"indirection_level_string": {
+"addr": 415548,
+"size": 552
+},
+"close_pgrp_pipe": {
+"addr": 515408,
+"size": 12
+},
+"progcomp_size": {
+"addr": 703684,
+"size": 28
+},
+"zreadretry": {
+"addr": 822176,
+"size": 120
+},
+"alloc_word_desc": {
+"addr": 407980,
+"size": 68
+},
+"flush_parser_state": {
+"addr": 390284,
+"size": 72
+},
+"sv_histsize": {
+"addr": 475044,
+"size": 252
+},
+"fnx_fromfs": {
+"addr": 843756,
+"size": 4
+},
+"make_child": {
+"addr": 504240,
+"size": 1084
+},
+"run_return_trap": {
+"addr": 602888,
+"size": 80
+},
+"top_level_cleanup": {
+"addr": 614112,
+"size": 84
+},
+"unbind_variable_noref": {
+"addr": 467940,
+"size": 48
+},
+"itos": {
+"addr": 821504,
+"size": 92
+},
+"strvec_len": {
+"addr": 831620,
+"size": 24
+},
+"list_rest_of_args": {
+"addr": 537240,
+"size": 152
+},
+"find_procsub_child": {
+"addr": 551564,
+"size": 76
+},
+"parser_will_prompt": {
+"addr": 370072,
+"size": 40
+},
+"add_or_supercede_exported_var": {
+"addr": 471556,
+"size": 356
+},
+"sync_buffered_stream": {
+"addr": 605464,
+"size": 100
+},
+"sh_unset_nodelay_mode": {
+"addr": 403400,
+"size": 76
+},
+"pop_dollar_vars": {
+"addr": 473680,
+"size": 184
+},
+"procsub_prune": {
+"addr": 499364,
+"size": 148
+},
+"parse_string_to_word_list": {
+"addr": 380856,
+"size": 556
+},
+"all_digits": {
+"addr": 401892,
+"size": 32
+},
+"brand": {
+"addr": 846684,
+"size": 104
+},
+"set_login_shell": {
+"addr": 781184,
+"size": 36
+},
+"free_trap_strings": {
+"addr": 602968,
+"size": 120
+},
+"str_lastsame": {
+"addr": 682116,
+"size": 216
+},
+"initialize_bash_input": {
+"addr": 369328,
+"size": 56
+},
+"dispose_cond_node": {
+"addr": 422428,
+"size": 76
+},
+"readonly_builtin": {
+"addr": 765520,
+"size": 12
+},
+"show_func_attributes": {
+"addr": 767548,
+"size": 68
+},
+"set_sigint_handler": {
+"addr": 600416,
+"size": 92
+},
+"set_signal_async_ignored": {
+"addr": 604168,
+"size": 40
+},
+"glob_char_p": {
+"addr": 609028,
+"size": 108
+},
+"with_input_from_buffered_stream": {
+"addr": 607172,
+"size": 80
+},
+"jump_to_top_level": {
+"addr": 614716,
+"size": 24
+},
+"return_EOF": {
+"addr": 369324,
+"size": 4
+},
+"run_sigchld_trap": {
+"addr": 512668,
+"size": 364
+},
+"throw_to_top_level": {
+"addr": 614196,
+"size": 500
+},
+"string_quote_removal": {
+"addr": 538940,
+"size": 484
+},
+"completions_to_stringlist": {
+"addr": 695968,
+"size": 208
+},
+"make_word_list": {
+"addr": 408592,
+"size": 80
+},
+"signal_is_ignored": {
+"addr": 604064,
+"size": 20
+},
+"new_var_context": {
+"addr": 471980,
+"size": 104
+},
+"set_error_trap": {
+"addr": 600364,
+"size": 12
+},
+"bind_builtin": {
+"addr": 705952,
+"size": 1656
+},
+"dispose_command": {
+"addr": 421688,
+"size": 364
+},
+"assign_array_from_string": {
+"addr": 632256,
+"size": 84
+},
+"assoc_dequote_escapes": {
+"addr": 639620,
+"size": 100
+},
+"unbind_args": {
+"addr": 360768,
+"size": 28
+},
+"copy_word_list": {
+"addr": 481356,
+"size": 100
+},
+"coproc_pidchk": {
+"addr": 442048,
+"size": 148
+},
+"find_string_in_alist": {
+"addr": 680536,
+"size": 116
+},
+"builtin_address": {
+"addr": 715264,
+"size": 36
+},
+"minus_o_option_value": {
+"addr": 760056,
+"size": 116
+},
+"shift_builtin": {
+"addr": 767672,
+"size": 308
+},
+"xtrace_print_arith_cmd": {
+"addr": 418304,
+"size": 164
+},
+"array_slice": {
+"addr": 624180,
+"size": 112
+},
+"bashline_reset_event_hook": {
+"addr": 664428,
+"size": 16
+},
+"initialize_shell_options": {
+"addr": 761764,
+"size": 108
+},
+"parse_command": {
+"addr": 363288,
+"size": 424
+},
+"expand_prompt_string": {
+"addr": 542588,
+"size": 220
+},
+"sh_needarg": {
+"addr": 716608,
+"size": 16
+},
+"u32toutf16": {
+"addr": 844272,
+"size": 88
+},
+"change_flag": {
+"addr": 492232,
+"size": 360
+},
+"absolute_program": {
+"addr": 402720,
+"size": 32
+},
+"print_simple_command": {
+"addr": 418468,
+"size": 96
+},
+"command_connect": {
+"addr": 408724,
+"size": 64
+},
+"xbcopy": {
+"addr": 682332,
+"size": 16
+},
+"bash_add_history": {
+"addr": 651524,
+"size": 560
+},
+"ifs_firstchar": {
+"addr": 531384,
+"size": 136
+},
+"_start": {
+"addr": 352656,
+"size": 20
+},
+"unbind_func": {
+"addr": 468248,
+"size": 108
+},
+"set_lang": {
+"addr": 684272,
+"size": 116
+},
+"full_pathname": {
+"addr": 405016,
+"size": 136
+},
+"local_exported_variables": {
+"addr": 469540,
+"size": 12
+},
+"with_input_from_stdin": {
+"addr": 369524,
+"size": 84
+},
+"get_word_from_string": {
+"addr": 534888,
+"size": 964
+},
+"zwrite": {
+"addr": 840344,
+"size": 152
+},
+"getmaxgroups": {
+"addr": 821340,
+"size": 76
+},
+"coproc_closeall": {
+"addr": 441108,
+"size": 52
+},
+"phash_flush": {
+"addr": 591756,
+"size": 28
+},
+"strvec_dispose": {
+"addr": 831696,
+"size": 44
+},
+"set_builtin": {
+"addr": 761964,
+"size": 728
+},
+"fc_execute_file": {
+"addr": 726860,
+"size": 8
+},
+"xmalloc": {
+"addr": 704140,
+"size": 60
+},
+"start_job": {
+"addr": 511024,
+"size": 796
+},
+"arrayvar_copyval": {
+"addr": 630036,
+"size": 124
+},
+"unalias_builtin": {
+"addr": 705748,
+"size": 204
+},
+"coproc_checkfd": {
+"addr": 441444,
+"size": 68
+},
+"sv_hostfile": {
+"addr": 475000,
+"size": 44
+},
+"bash_delete_history_range": {
+"addr": 649752,
+"size": 100
+},
+"xreallocarray": {
+"addr": 704300,
+"size": 68
+},
+"shtimer_flush": {
+"addr": 847344,
+"size": 72
+},
+"locale_expand": {
+"addr": 684920,
+"size": 420
+},
+"make_bare_word": {
+"addr": 408048,
+"size": 88
+},
+"add_alias": {
+"addr": 621636,
+"size": 320
+},
+"number_of_args": {
+"addr": 712736,
+"size": 16
+},
+"builtin_builtin": {
+"addr": 708256,
+"size": 140
+},
+"help_builtin": {
+"addr": 738536,
+"size": 2276
+},
+"absolute_pathname": {
+"addr": 404776,
+"size": 88
+},
+"shtimer_alrm": {
+"addr": 848276,
+"size": 8
+},
+"glob_vector": {
+"addr": 800404,
+"size": 1736
+},
+"sh_realpath": {
+"addr": 828524,
+"size": 244
+},
+"can_optimize_cat_file": {
+"addr": 727912,
+"size": 92
+},
+"match_pattern_char": {
+"addr": 818880,
+"size": 280
+},
+"shtimer_select": {
+"addr": 847948,
+"size": 328
+},
+"internal_inform": {
+"addr": 484292,
+"size": 80
+},
+"give_terminal_to": {
+"addr": 505504,
+"size": 204
+},
+"strvec_from_word_list": {
+"addr": 832244,
+"size": 188
+},
+"nohup_job": {
+"addr": 502516,
+"size": 44
+},
+"redirection_error": {
+"addr": 688372,
+"size": 608
+},
+"expand_and_quote_kvpair_word": {
+"addr": 633536,
+"size": 136
+},
+"hash_string": {
+"addr": 592900,
+"size": 48
+},
+"evalexp": {
+"addr": 485132,
+"size": 272
+},
+"retrieve_proc_status": {
+"addr": 496304,
+"size": 108
+},
+"zcatfd": {
+"addr": 840208,
+"size": 136
+},
+"match_pattern_wchar": {
+"addr": 819664,
+"size": 288
+},
+"assoc_to_assign": {
+"addr": 641200,
+"size": 788
+},
+"array_remove_quoted_nulls": {
+"addr": 625200,
+"size": 92
+},
+"make_default_mailpath": {
+"addr": 594968,
+"size": 92
+},
+"coproc_fdrestore": {
+"addr": 442036,
+"size": 12
+},
+"builtin_error": {
+"addr": 716140,
+"size": 144
+},
+"signal_is_pending": {
+"addr": 604024,
+"size": 20
+},
+"begin_unwind_frame": {
+"addr": 607320,
+"size": 12
+},
+"expand_string_dollar_quote": {
+"addr": 539728,
+"size": 1668
+},
+"dequote_word": {
+"addr": 550936,
+"size": 88
+},
+"set_ppid": {
+"addr": 457276,
+"size": 128
+},
+"have_unwind_protects": {
+"addr": 608252,
+"size": 20
+},
+"strlist_dispose": {
+"addr": 829920,
+"size": 52
+},
+"word_split": {
+"addr": 559924,
+"size": 52
+},
+"set_signal_ignored": {
+"addr": 604144,
+"size": 24
+},
+"get_new_window_size": {
+"addr": 840828,
+"size": 240
+},
+"maybe_make_restricted": {
+"addr": 360228,
+"size": 124
+},
+"restore_default_signal": {
+"addr": 599776,
+"size": 368
+},
+"get_array_value": {
+"addr": 638264,
+"size": 16
+},
+"u32reset": {
+"addr": 843760,
+"size": 76
+},
+"wextglob_pattern_p": {
+"addr": 819600,
+"size": 64
+},
+"set_job_control": {
+"addr": 514928,
+"size": 176
+},
+"command_error": {
+"addr": 485008,
+"size": 48
+},
+"restore_input_line_state": {
+"addr": 375508,
+"size": 92
+},
+"read_tty_cleanup": {
+"addr": 758808,
+"size": 32
+},
+"sh_strvis": {
+"addr": 845908,
+"size": 220
+},
+"reset_signal_handlers": {
+"addr": 603140,
+"size": 12
+},
+"array_copy": {
+"addr": 624040,
+"size": 140
+},
+"all_variables_matching_prefix": {
+"addr": 469928,
+"size": 260
+},
+"delete_job": {
+"addr": 501808,
+"size": 664
+},
+"bind_int_variable": {
+"addr": 465280,
+"size": 332
+},
+"read_builtin_timeout": {
+"addr": 750956,
+"size": 72
+},
+"array_reference": {
+"addr": 626636,
+"size": 196
+},
+"sort_variables": {
+"addr": 469264,
+"size": 48
+},
+"wait_for_single_pid": {
+"addr": 506044,
+"size": 372
+},
+"pop_context": {
+"addr": 473640,
+"size": 40
+},
+"input_avail": {
+"addr": 843204,
+"size": 180
+},
+"importable_function_name": {
+"addr": 402596,
+"size": 124
+},
+"procsub_waitpid": {
+"addr": 497300,
+"size": 64
+},
+"let_builtin": {
+"addr": 746112,
+"size": 240
+},
+"make_if_command": {
+"addr": 409708,
+"size": 68
+},
+"list_one_job": {
+"addr": 503564,
+"size": 20
+},
+"array_create_element": {
+"addr": 623752,
+"size": 100
+},
+"internal_wstrmatch": {
+"addr": 810676,
+"size": 100
+},
+"execute_command_internal": {
+"addr": 423232,
+"size": 14028
+},
+"sigterm_sighandler": {
+"addr": 615768,
+"size": 16
+},
+"parse_string_to_command": {
+"addr": 375600,
+"size": 328
+},
+"optimize_connection_fork": {
+"addr": 727488,
+"size": 164
+},
+"sh_chkwrite": {
+"addr": 712028,
+"size": 168
+},
+"array_rshift": {
+"addr": 624636,
+"size": 188
+},
+"assoc_to_string": {
+"addr": 642336,
+"size": 308
+},
+"strlist_print": {
+"addr": 831104,
+"size": 108
+},
+"find_variable_nameref_for_create": {
+"addr": 460768,
+"size": 156
+},
+"find_function_def": {
+"addr": 461704,
+"size": 12
+},
+"internal_debug": {
+"addr": 483068,
+"size": 32
+},
+"assoc_modcase": {
+"addr": 640260,
+"size": 172
+},
+"save_bash_input": {
+"addr": 605148,
+"size": 316
+},
+"push_args": {
+"addr": 474088,
+"size": 160
+},
+"strmatch": {
+"addr": 806336,
+"size": 20
+},
+"make_cond_node": {
+"addr": 409960,
+"size": 84
+},
+"set_jobs_list_frozen": {
+"addr": 514904,
+"size": 12
+},
+"all_shell_functions": {
+"addr": 469416,
+"size": 8
+},
+"gen_compspec_completions": {
+"addr": 696176,
+"size": 2348
+},
+"move_to_high_fd": {
+"addr": 403924,
+"size": 272
+},
+"reset_completer_word_break_chars": {
+"addr": 653048,
+"size": 84
+},
+"progcomp_walk": {
+"addr": 704088,
+"size": 36
+},
+"parser_save_alias": {
+"addr": 370920,
+"size": 40
+},
+"num_fifos": {
+"addr": 551260,
+"size": 12
+},
+"get_job_spec": {
+"addr": 714116,
+"size": 252
+},
+"pre_process_line": {
+"addr": 650520,
+"size": 612
+},
+"check_selfref": {
+"addr": 402316,
+"size": 140
+},
+"init_job_stats": {
+"addr": 493016,
+"size": 24
+},
+"cond_expand_word": {
+"addr": 539512,
+"size": 216
+},
+"signal_is_hard_ignored": {
+"addr": 604084,
+"size": 20
+},
+"dispose_fd_bitmap": {
+"addr": 422768,
+"size": 40
+},
+"sv_mail": {
+"addr": 474892,
+"size": 36
+},
+"strvec_strcmp": {
+"addr": 832136,
+"size": 36
+},
+"unlink_fifo_list": {
+"addr": 551348,
+"size": 76
+},
+"should_optimize_fork": {
+"addr": 727056,
+"size": 172
+},
+"uconvert": {
+"addr": 841396,
+"size": 444
+},
+"base_pathname": {
+"addr": 404944,
+"size": 72
+},
+"continue_builtin": {
+"addr": 707936,
+"size": 180
+},
+"getopts_builtin": {
+"addr": 778380,
+"size": 888
+},
+"reset_mail_timer": {
+"addr": 594436,
+"size": 28
+},
+"check_mail": {
+"addr": 595412,
+"size": 540
+},
+"unlink_fifo": {
+"addr": 551272,
+"size": 76
+},
+"termsig_sighandler": {
+"addr": 613692,
+"size": 248
+},
+"glob_filename": {
+"addr": 803556,
+"size": 1836
+},
+"bash_execute_unix_command": {
+"addr": 672608,
+"size": 828
+},
+"get_original_tty_job_signals": {
+"addr": 505708,
+"size": 112
+},
+"next_pending_trap": {
+"addr": 599028,
+"size": 48
+},
+"getc_with_restart": {
+"addr": 604644,
+"size": 300
+},
+"save_input_line_state": {
+"addr": 375404,
+"size": 104
+},
+"set_pipestatus_array": {
+"addr": 475664,
+"size": 344
+},
+"print_unix_command_map": {
+"addr": 674188,
+"size": 96
+},
+"print_command": {
+"addr": 412328,
+"size": 36
+},
+"seedrand32": {
+"addr": 846996,
+"size": 4
+},
+"set_debug_trap": {
+"addr": 600312,
+"size": 12
+},
+"all_aliases": {
+"addr": 622204,
+"size": 184
+},
+"check_add_history": {
+"addr": 652084,
+"size": 416
+},
+"hash_builtin": {
+"addr": 737272,
+"size": 1072
+},
+"builtin_usage": {
+"addr": 711636,
+"size": 108
+},
+"set_bashopts": {
+"addr": 781760,
+"size": 380
+},
+"free_pushed_string_input": {
+"addr": 370796,
+"size": 4
+},
+"history_number": {
+"addr": 652560,
+"size": 80
+},
+"sh_setclexec": {
+"addr": 403536,
+"size": 12
+},
+"set_dollar_vars_unchanged": {
+"addr": 712764,
+"size": 12
+},
+"set_itemlist_dirty": {
+"addr": 695400,
+"size": 16
+},
+"assoc_to_kvpair": {
+"addr": 640432,
+"size": 768
+},
+"sh_contains_shell_metas": {
+"addr": 835572,
+"size": 164
+},
+"run_error_trap": {
+"addr": 602844,
+"size": 44
+},
+"coproc_rclose": {
+"addr": 441340,
+"size": 52
+},
+"shell_execve": {
+"addr": 444360,
+"size": 1184
+},
+"sv_terminal": {
+"addr": 474936,
+"size": 64
+},
+"tt_setnocanon": {
+"addr": 823652,
+"size": 24
+},
+"delete_all_aliases": {
+"addr": 622124,
+"size": 80
+},
+"find_variable_nameref_for_assignment": {
+"addr": 460924,
+"size": 132
+},
+"dispose_saved_dollar_vars": {
+"addr": 473864,
+"size": 136
+},
+"flush_temporary_env": {
+"addr": 471496,
+"size": 60
+},
+"bash_logout": {
+"addr": 733556,
+"size": 72
+},
+"push_context": {
+"addr": 473356,
+"size": 68
+},
+"print_var_function": {
+"addr": 459440,
+"size": 56
+},
+"hash_copy": {
+"addr": 592612,
+"size": 288
+},
+"copy_function_def": {
+"addr": 482560,
+"size": 40
+}
+}

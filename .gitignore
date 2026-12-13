@@ -1,0 +1,11 @@
+# 构建产物
+build/
+*.o
+*.inj
+binject
+
+# 编辑器
+*.swp
+*~
+.vscode/
+.idea/
