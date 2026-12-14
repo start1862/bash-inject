@@ -107,8 +107,26 @@ thunk 里重放，再跳回入口之后。这些细节在 `core` 与 `injector` 
 
 ## 四、构建
 
+构建脚本会自动识别运行环境：**在 Termux 里直接跑最省事**，它自带
+`clang` 与 `g++`，产物天然就是 Android 原生 PIE，不需要任何交叉工具链。
+
+### 方式 A：在 Termux 内原生构建（推荐）
+
 ```bash
-# 需要 clang（编译 core.o 与注入器）与 Android NDK（编译 tpm）
+pkg install clang
+export BASH_ORIG=$PREFIX/bin/bash      # 或 ~/bash_orig
+./build.sh
+```
+
+脚本检测到 `$PREFIX/bin/clang` 就用它编译 `core.o` 和 `tpm`，两步都不会
+碰到 glibc / seccomp 那一类问题。
+
+### 方式 B：在 x86_64 Linux 上交叉编译
+
+需要 clang 与 Android NDK：
+
+```bash
+export NDK=/path/to/android-ndk       # 或设 CCD_TPM 指定包装器全路径
 export BASH_ORIG=/path/to/original/bash
 ./build.sh
 ```
@@ -125,20 +143,34 @@ export BASH_ORIG=/path/to/original/bash
 | 变量 | 默认值 | 说明 |
 |---|---|---|
 | `BASH_ORIG` | 必填 | 原始未注入的 bash |
-| `CC_CORE` | `clang` | 编译 `core.o` 的 aarch64 编译器 |
+| `CC_CORE` | 自动探测 | 编译 `core.o` 的 aarch64 编译器 |
 | `TARGET` | `aarch64-linux-android` | `--target` 三元组 |
-| `NDK` | `/opt/android-ndk-r26d` | Android NDK 根目录 |
-| `CCD_TPM` | 自动探测 | NDK 里 `aarch64-linux-androidNN-clang` 全路径 |
-| `CXX_HOST` | `g++` | 编译注入器的宿主 C++ 编译器 |
+| `CCD_TPM` | 自动探测 | 编译 `tpm` 的编译器全路径 |
+| `NDK` | 自动探测 | Android NDK 根目录（仅交叉编译时需要） |
+| `CXX_HOST` | 自动探测 | 编译注入器的宿主 C++ 编译器 |
 | `OUTDIR` | `./build` | 产物目录 |
 
-### 为什么 tpm 必须用 NDK 编译
+### 关于字节一致性
 
-`tpm` 是跑在 Termux 里的 Android 原生进程。用 GNU 交叉 gcc（哪怕加
-`-static`）编出来的 glibc 产物在 Android 上会被 seccomp 拦截，运行时
-直接报 `Unknown signal 31`（SIGSYS）崩掉。它必须链 `/system/bin/linker64`，
-也就是用 NDK 的 `aarch64-linux-androidNN-clang` 包装器编译。
-本次发布版产生的就是这种 PIE 动态可执行文件。
+不同的 clang 版本生成的机器码会有细微差别，产物的哈希因此不同，功能等价：
+
+| 环境 | `.text` 大小 | `bash.inj` sha256 |
+|---|---|---|
+| clang 18（容器交叉） | 0x2c20 | `52c925dc2e0b3358662e1b7d8b6f65bce67a3a61ce96df8be732cc85e8aa3110` |
+| clang 21（Termux 原生） | 0x2b34 | `6d3da41e7e4e6802831319b1ab99f5231a7a0bcf6172795555e7f74cfa6131fc` |
+
+两侧产出的 `tpm` 在 Termux clang 下与 NDK 包装器下**逐字节相同**
+（`sha256 = 0d7599a7a110a22c260a147e18ce24a7d0168b4bd53b78e6bc83a170fe97dff4`，
+29856 字节）。要逐字节复现某个哈希，必须用同版本 clang + 同样的 `TARGET`。
+
+### 为什么不要用 GNU 交叉 gcc 编 tpm
+
+`tpm` 是跑在 Termux 里的 Android 原生进程。用 `aarch64-linux-gnu-gcc`
+（哪怕加 `-static`）编出来的 glibc 静态产物在 Android 上会被 seccomp
+拦截，一运行就报 `Unknown signal 31`（SIGSYS）直接崩掉。它必须链
+`/system/bin/linker64`，也就是用 Android 的 clang（Termux 原生或 NDK
+包装器）。构建脚本只会自动探测这两者，不会退回 GNU 交叉 gcc；如果你
+手动用 `CCD_TPM` 指定了 GNU gcc，脚本不会拦你，但产物在手机上跑不起来。
 
 ### 关于 `TARGET`：它会影响生成的机器码
 
@@ -149,15 +181,10 @@ export BASH_ORIG=/path/to/original/bash
 - `aarch64-linux-android`：`.text` = 0x2c20（11296 字节）
 - `aarch64-linux-gnu`：`.text` = 0x2c0c（11276 字节）
 
+具体表现为 `ensure_init` 从 2692 变 2672 字节，`"/dev/pts/"` 这个 8 字节
+常量由 `.rodata.cst8` + 单条 `ldr d0` 变成 4 条 `movk` 立即数拼装。
 两者功能都正常，但注入产物的字节不同。若要复现发布版的字节，
-请保持 `TARGET` 与 `-fno-addrsig` 不变。仓库给出的校验值
-（`sha256 = 52c925dc...`，1297168 字节）就是在默认配置下得到的。
-
-在 Termux 内原生构建：
-
-```bash
-CC_CORE=clang CXX_HOST=clang++ BASH_ORIG=$PREFIX/bin/bash ./build.sh
-```
+请保持 `TARGET` 与 `-fno-addrsig` 不变。
 
 ---
 
