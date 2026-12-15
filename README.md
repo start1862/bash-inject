@@ -136,7 +136,7 @@ export BASH_ORIG=/path/to/original/bash
 - `binject` —— 注入器（在构建机上跑）
 - `core.o` —— 注入核心（aarch64 PIC 目标文件）
 - `tpm` —— 插件管理器（Android aarch64 可执行文件）
-- `bash.inj` —— 注入后的 bash
+- `bash-new` —— 注入后的 bash
 
 可用环境变量：
 
@@ -154,7 +154,7 @@ export BASH_ORIG=/path/to/original/bash
 
 不同的 clang 版本生成的机器码会有细微差别，产物的哈希因此不同，功能等价：
 
-| 环境 | `.text` 大小 | `bash.inj` sha256 |
+| 环境 | `.text` 大小 | `bash-new` sha256 |
 |---|---|---|
 | clang 18（容器交叉） | 0x2c20 | `52c925dc2e0b3358662e1b7d8b6f65bce67a3a61ce96df8be732cc85e8aa3110` |
 | clang 21（Termux 原生） | 0x2b34 | `6d3da41e7e4e6802831319b1ab99f5231a7a0bcf6172795555e7f74cfa6131fc` |
@@ -193,7 +193,7 @@ export BASH_ORIG=/path/to/original/bash
 ```bash
 # 注入后的 bash 直接覆盖安装。注意 Termux 下正在运行的 bash 无法直接覆盖，
 # 先拷到临时文件再原子替换，避免 "Text file busy"
-cp build/bash.inj $PREFIX/bin/bash.new
+cp build/bash-new $PREFIX/bin/bash.new
 chmod 755 $PREFIX/bin/bash.new
 mv -f $PREFIX/bin/bash.new $PREFIX/bin/bash
 

@@ -112,7 +112,7 @@ echo "==> 4/4 生成注入版 bash"
 "$BUILD/binject" \
     "${BASH_ORIG:?请用 BASH_ORIG 指定原始 bash 文件路径}" \
     "$BUILD/core.o" \
-    "$BUILD/bash.inj" \
+    "$BUILD/bash-new" \
     "$ROOT/core/meta"
 
 echo
@@ -120,17 +120,17 @@ echo "完成。产物在 $BUILD/"
 echo "  binject    注入器（宿主可执行）"
 echo "  core.o     注入核心（aarch64 目标文件）"
 echo "  tpm        插件管理器（aarch64 可执行）"
-echo "  bash.inj   已注入的 bash"
+echo "  bash-new  已注入的 bash"
 echo
 if command -v sha256sum >/dev/null 2>&1; then
     echo "产物校验："
-    sha256sum "$BUILD/bash.inj" | sed 's/^/  bash.inj /'
+    sha256sum "$BUILD/bash-new" | sed 's/^/  bash-new /'
     sha256sum "$BUILD/tpm" | sed 's/^/  tpm      /'
     echo
     echo "参考（clang 18 + aarch64-linux-android，容器交叉编译）："
-    echo "  bash.inj sha256 = 52c925dc2e0b3358662e1b7d8b6f65bce67a3a61ce96df8be732cc85e8aa3110"
+    echo "  bash-new sha256 = 52c925dc2e0b3358662e1b7d8b6f65bce67a3a61ce96df8be732cc85e8aa3110"
     echo "参考（clang 21，Termux 原生编译）："
-    echo "  bash.inj sha256 = 6d3da41e7e4e6802831319b1ab99f5231a7a0bcf6172795555e7f74cfa6131fc"
+    echo "  bash-new sha256 = 6d3da41e7e4e6802831319b1ab99f5231a7a0bcf6172795555e7f74cfa6131fc"
     echo "  tpm      sha256 = 0d7599a7a110a22c260a147e18ce24a7d0168b4bd53b78e6bc83a170fe97dff4"
     echo
     echo "哈希不同不等于有问题：不同 clang 版本生成的机器码有细微差别，功能等价。"
