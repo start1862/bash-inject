@@ -303,6 +303,9 @@ static u32 ldp_post(u32 rt, u32 rt2, u32 rn, i64 imm) {
 static u32 movz(u32 rd, u32 imm16) {
     return 0x52800000u | ((imm16 & 0xFFFFu) << 5) | rd;
 }
+static u32 movk(u32 rd, u32 imm16, u32 shift) {
+    return 0x72800000u | ((shift / 16) << 21) | ((imm16 & 0xFFFFu) << 5) | rd;
+}
 static u32 bl(u64 off) {
     return 0x94000000u | ((u32)(off >> 2) & 0x3FFFFFFu);
 }
@@ -369,6 +372,13 @@ static u32 retarget_bcond(u32 insn, u64 new_pc, u64 orig_pc) {
 
 // ---------------------------------------------------------------- 主体构造
 typedef std::vector<u32> Words;
+// hook id 是 32 位（0xGGNNNN），单条 movz 只能装 16 位；高位非零时
+// 补一条 movk 装高 16 位。高位为零时仍只发一条，保证旧 id（<=0xFFFF）
+// 的产物与之前逐字节一致。
+static void emit_mov_id(Words &w, u32 rd, u32 id) {
+    w.push_back(movz(rd, id & 0xFFFFu));
+    if (id >> 16) w.push_back(movk(rd, (id >> 16) & 0xFFFFu, 16));
+}
 
 static void emit_save(Words &w) {
     w.push_back(stp_pre(29, 30, 31, -(i64)FRAME));
@@ -390,7 +400,7 @@ static void emit_hooks(Words &w, u64 thunk_va, u32 hid, u64 label_va,
     for (size_t i = 0; i < ids.size(); i++) {
         u32 aid = ids[i].first;
         u64 alab = ids[i].second;
-        w.push_back(movz(0, aid));
+        emit_mov_id(w, 0, aid);
         u64 iv = thunk_va + 4 * (u64)w.size();
         w.push_back(adrp(1, (alab & ~(u64)0xFFF) - (iv & ~(u64)0xFFF)));
         w.push_back(add_lo12(1, 1, alab));
@@ -451,7 +461,7 @@ static Words build_ret_x0(u32 hid, u64 thunk_va, u64 label_va, u64 target_va, u3
     w.push_back(0xD10083FFu);                 // sub  sp, sp, #32
     w.push_back(0xF9000FFEu);                 // str  x30, [sp, #24]
     w.push_back(0xF9000BE0u);                 // str  x0,  [sp, #16]
-    w.push_back(movz(0, hid));                // mov  x0, #hid
+    emit_mov_id(w, 0, hid);                   // mov  x0, #hid (32 位)
     u64 iv = thunk_va + 4 * (u64)w.size();
     w.push_back(adrp(1, (label_va & ~(u64)0xFFF) - (iv & ~(u64)0xFFF)));
     w.push_back(add_lo12(1, 1, label_va));

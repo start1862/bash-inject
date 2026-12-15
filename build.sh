@@ -128,9 +128,8 @@ if command -v sha256sum >/dev/null 2>&1; then
     sha256sum "$BUILD/tpm" | sed 's/^/  tpm      /'
     echo
     echo "参考（clang 18 + aarch64-linux-android，容器交叉编译）："
-    echo "  bash-new sha256 = 52c925dc2e0b3358662e1b7d8b6f65bce67a3a61ce96df8be732cc85e8aa3110"
-    echo "参考（clang 21，Termux 原生编译）："
-    echo "  bash-new sha256 = 6d3da41e7e4e6802831319b1ab99f5231a7a0bcf6172795555e7f74cfa6131fc"
+    echo "  bash-new sha256 = e7f048484495a8d24d15b016d18f270f3d200c4e66b263800535c0d9e9388666"
+    echo "参考（clang 21，Termux 原生编译的 tpm）："
     echo "  tpm      sha256 = 0d7599a7a110a22c260a147e18ce24a7d0168b4bd53b78e6bc83a170fe97dff4"
     echo
     echo "哈希不同不等于有问题：不同 clang 版本生成的机器码有细微差别，功能等价。"

@@ -244,6 +244,15 @@ tpm source list                  列出源
   （`pltmap.json`、`syms.json`、`hooks_map2.json`、`midpoints5.json`），
   它们描述了目标 bash 里的符号地址与插桩站点。**换一个 bash 版本就必须
   重新生成这四个文件**，否则会注到错误的地址上。
+- **hook id 是 32 位的 `0xGGNNNN`**：GG 是分组（1 字节），NNNN 是组内序号
+  （**2 字节**，每组 65536 个）。跳板（thunk）装载 id 时，低 16 位用
+  `movz`，高 16 位非零时再补一条 `movk`；旧 id（<=0xFFFF）仍只发一条，
+  产物字节与改造前完全一致。0x16xx 组即为此格式的实际用例
+  （如 `HOOK_DEEP_TOP_CLEANUP = 0x160001`）。
+- 插件每个订阅表的容量是 `MAXSUB`（当前 256 个 id/插件），与 id 位宽
+  无关；`core.c` 里 `g_sub[MAXP][MAXSUB]` 位于 `.trans_bss`，调大
+  `MAXSUB` 会直接改变产物大小与哈希（0x16 组落地后 `bash-new` 为
+  1355280 字节）。
 - 本项目的正确性验证方式是**逐字节比对**：同一份输入、同一份元数据，
   注入产物必须完全一致。修改注入器后务必做这个比对。
 

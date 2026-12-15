@@ -1,7 +1,7 @@
 /* bash 插件宿主核心
  *
  * 一个可注入到 bash 可执行文件里的通用插件框架：
- *   1. hook id 使用 0xGGNN 编码，按阶段分组
+ *   1. hook id 使用 0xGGNNNN 编码（GG=分组，NNNN=组内序号 16 位），按阶段分组
  *   2. ctx_generic 等上下文结构在末尾追加字段（旧插件偏移不变）
  *   3. 专用 ctx 封装：stream / builtin / exec / result
  *   4. 插件元数据（trans_plugin_get_info）：订阅表 + priority 排序
@@ -109,7 +109,7 @@ typedef struct trans_plugin_info {
   const char *archs;
 } trans_plugin_info;
 
-/* ---- hook 编号（0xGGNN），与 trans_plugin.h 对齐 ---- */
+/* ---- hook 编号（0xGGNNNN，组内 16 位序号，每组 65536 个），与 trans_plugin.h 对齐 ---- */
 /* 0x00xx 生命周期 */
 #define HOOK_SHELL_START            0x0001
 #define HOOK_SHELL_EXIT             0x0002
@@ -246,6 +246,23 @@ typedef struct trans_plugin_info {
 #define HOOK_BUILTIN_KILL           0x1522
 #define HOOK_BUILTIN_JOBS           0x1523
 #define HOOK_BUILTIN_TRAP           0x1524
+/* 0x16xx 深度入口（组内 16 位序号，id > 0xFFFF，跳板用 movz+movk 两条装） */
+#define HOOK_DEEP_TOP_CLEANUP       0x160001
+#define HOOK_DEEP_THROW_TOP         0x160002
+#define HOOK_DEEP_INIT_TRAPS        0x160003
+#define HOOK_DEEP_INIT_SIGNALS      0x160004
+#define HOOK_DEEP_EXPAND_UNSPLIT    0x160005
+#define HOOK_DEEP_EXPAND_ASSIGN     0x160006
+#define HOOK_DEEP_UNDO_REDIR        0x160007
+#define HOOK_DEEP_WAIT_BG_PIDS      0x160008
+#define HOOK_DEEP_VAR_SET_IF_NOT    0x160009
+#define HOOK_DEEP_VAR_BIND_INT      0x16000A
+#define HOOK_DEEP_PROMPT_LEVEL      0x16000B
+#define HOOK_DEEP_NOTFOUND          0x16000C
+#define HOOK_DEEP_ERANGE            0x16000D
+#define HOOK_DEEP_FIND_USER_CMD     0x16000E
+#define HOOK_DEEP_WORD_MAKE         0x16000F
+#define HOOK_DEEP_WORD_FREE         0x160010
 
 extern void *dlopen(const char *, int);
 extern void *dlsym(void *, const char *);
@@ -287,7 +304,7 @@ typedef struct dirent_x {
 
 #define DEFAULT_PLUGIN_DIR "/data/data/com.termux/files/usr/lib/bash/trans-plugins"
 #define MAXP 32
-#define MAXSUB 64
+#define MAXSUB 256
 #define CAP_MAX (256 * 1024)
 #define HIGHFD 10
 #define DEFER_MAX 8
