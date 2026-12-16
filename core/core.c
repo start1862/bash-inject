@@ -267,6 +267,7 @@ typedef struct trans_plugin_info {
 extern void *dlopen(const char *, int);
 extern void *dlsym(void *, const char *);
 extern void free(void *);
+extern void *malloc(u64);
 extern char *strdup(const char *);
 extern void *memset(void *, int, u64);
 extern u64 strlen(const char *);
@@ -304,7 +305,9 @@ typedef struct dirent_x {
 
 #define DEFAULT_PLUGIN_DIR "/data/data/com.termux/files/usr/lib/bash/trans-plugins"
 #define MAXP 32
-#define MAXSUB 256
+/* 订阅表改为动态分配（见 load_all），这里只是扫描时的安全上限，
+   用来防插件忘了写 0 结尾时跑到野内存。不会被它截断。 */
+#define SUB_MAX 65536
 #define CAP_MAX (256 * 1024)
 #define HIGHFD 10
 #define DEFER_MAX 8
@@ -316,8 +319,7 @@ typedef struct dirent_x {
 BS static void *g_h[MAXP];
 BS static disp_fn g_d[MAXP];
 BS static info_fn g_i[MAXP];
-BS static u32 g_sub[MAXP][MAXSUB];
-BS static u32 g_subscratch[MAXSUB];
+BS static u32 *g_sub[MAXP];
 BS static int g_nsub[MAXP];
 BS static int g_prio[MAXP];
 BS static int g_n;
@@ -483,24 +485,23 @@ static int is_subscribed(int idx, u32 id)
 
 static void sort_by_prio(void)
 {
-  int i, j, kk, m;
-  /* 插入排序：priority 小的先跑。用全局暂存行保存被插入项，避免大栈帧。 */
+  int i, j, m;
+  /* 插入排序：priority 小的先跑。
+     订阅表已是指针（动态分配），排序时只交换指针，不再拷数组。 */
   for (i = 1; i < g_n; i++) {
-    void *kh; disp_fn kd; info_fn ki; int kp, kn;
+    void *kh; disp_fn kd; info_fn ki; int kp, kn; u32 *ks;
     j = i - 1;
     if (j < 0 || g_prio[j] <= g_prio[i]) continue;
     kh = g_h[i]; kd = g_d[i]; ki = g_i[i];
-    kp = g_prio[i]; kn = g_nsub[i];
-    for (kk = 0; kk < MAXSUB; kk++) g_subscratch[kk] = g_sub[i][kk];
+    kp = g_prio[i]; kn = g_nsub[i]; ks = g_sub[i];
     while (j >= 0 && g_prio[j] > kp) j--;
     for (m = i; m > j + 1; m--) {
       g_h[m] = g_h[m - 1]; g_d[m] = g_d[m - 1]; g_i[m] = g_i[m - 1];
       g_prio[m] = g_prio[m - 1]; g_nsub[m] = g_nsub[m - 1];
-      for (kk = 0; kk < MAXSUB; kk++) g_sub[m][kk] = g_sub[m - 1][kk];
+      g_sub[m] = g_sub[m - 1];
     }
     g_h[j + 1] = kh; g_d[j + 1] = kd; g_i[j + 1] = ki;
-    g_prio[j + 1] = kp; g_nsub[j + 1] = kn;
-    for (kk = 0; kk < MAXSUB; kk++) g_sub[j + 1][kk] = g_subscratch[kk];
+    g_prio[j + 1] = kp; g_nsub[j + 1] = kn; g_sub[j + 1] = ks;
   }
 }
 
@@ -558,12 +559,17 @@ static void load_all(void)
         if (pi->priority != 0) g_prio[g_n] = pi->priority;
         if (pi->subscribes) {
           int c = 0;
-          while (c < MAXSUB - 1 && pi->subscribes[c] != 0) {
-            g_sub[g_n][c] = pi->subscribes[c];
-            c++;
+          while (c < SUB_MAX && pi->subscribes[c] != 0) c++;
+          if (c > 0) {
+            u32 *arr = (u32 *) malloc((u64) (c + 1) * 4);
+            if (arr) {
+              int t;
+              for (t = 0; t < c; t++) arr[t] = pi->subscribes[t];
+              arr[c] = 0;
+              g_sub[g_n] = arr;
+              g_nsub[g_n] = c;
+            }
           }
-          g_sub[g_n][c] = 0;
-          g_nsub[g_n] = c;
         }
       }
     }
@@ -599,7 +605,7 @@ static void ensure_init(void)
   {
     int z;
     for (z = 0; z < TSTACK; z++) g_tstack[z] = 0;
-    for (z = 0; z < MAXP; z++) { g_nsub[z] = 0; g_prio[z] = 1000; g_i[z] = 0; }
+    for (z = 0; z < MAXP; z++) { g_nsub[z] = 0; g_prio[z] = 1000; g_i[z] = 0; g_sub[z] = 0; }
   }
   read_status();
   read_cwd();
@@ -718,6 +724,12 @@ void trans_h_void(u32 id, const char *text, long value)
   if (id == HOOK_CAP_END) { trans_cap_end(); return; }
   if (g_st == 2) return;
   if (g_st == 0) ensure_init();
+  /* fork 前必须先结束捕获。捕获把 fd1 换成 /dev/pts/N（自建的 pty），
+     fork 出来的子进程会原样继承这个 fd1；子进程若比父进程活得久
+     （交互 shell、长时间命令），它的全部输出只写进父进程的捕获 pty，
+     而父进程阻塞在 wait 上永远到不了 CAP_END，输出就凭空消失。
+     在 make_child 入口先把捕获收尾、fd1 还原，子进程拿到的就是真终端。 */
+  if (id == HOOK_CMD_FORK_PRE && g_capfd != CAPFD_NONE) trans_cap_end();
   if (id == HOOK_PROMPT_TEXT && g_dq_n > 0) defer_flush();
   tpush();
   trans_generic_init(&g, id, text, value);
